@@ -719,3 +719,22 @@ figcaption{font-size:12.5px}
 
 /* 첫 화면(어두운 배경) 소셜 링크 글씨: 밝은 배경용 --ink 색을 덮어씀 */
 .hero2 .socials a span{color:inherit}
+
+/* 시즌 2 · 물음의 길 */
+.road-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:none;position:relative}
+.road-list li{display:flex;flex-direction:column;gap:6px;position:relative}
+.road-list li:not(:last-child)::after{content:"→";position:absolute;right:-17px;top:118px;font-family:var(--mono);color:var(--coral);font-size:14px}
+.road-list figure{margin:0 0 8px;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--rule)}
+.road-list figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.road-list a:hover figure img{transform:scale(1.03)}
+.road-list .st{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink-soft)}
+.road-list .st b{color:var(--coral);font-weight:500;margin-right:6px}
+.road-list .role{font-size:13px;color:var(--ink-soft);word-break:keep-all}
+.road-list .q{margin:6px 0 0;font-family:var(--display);font-weight:800;font-size:clamp(19px,1.9vw,23px);line-height:1.35;letter-spacing:-.02em;word-break:keep-all;text-wrap:balance}
+.road-list .did{margin:4px 0 0;font-size:14px;line-height:1.65;color:var(--ink-soft);word-break:keep-all}
+.road-list .go{margin-top:auto;padding-top:8px;font-size:13px;color:var(--teal);text-decoration:none}
+.road-end{margin:34px 0 0;padding-top:20px;border-top:1px solid var(--rule);font-family:var(--display);font-size:clamp(18px,2vw,22px);word-break:keep-all}
+.road-end a{font-family:var(--body);font-size:13px;color:var(--teal);margin-left:14px;white-space:nowrap}
+.note-src{margin:10px 0 0;font-size:13px;line-height:1.7;color:var(--ink-soft);max-width:56ch;word-break:keep-all}
+@media (max-width:900px){.road-list{grid-template-columns:1fr 1fr;gap:26px 16px}.road-list li::after{display:none}}
+@media (max-width:520px){.road-list{grid-template-columns:1fr}.road-list figure{aspect-ratio:16/10}.road-end a{display:inline-block;margin:8px 14px 0 0}}
