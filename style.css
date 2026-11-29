@@ -768,3 +768,5 @@ figcaption{font-size:12.5px}
 .topnav .links a span{white-space:nowrap}
 .topnav .brand{white-space:nowrap}
 @media (max-width:760px){.topnav .b-pre{display:none}.topnav .brand{font-size:17px}}
+@media (max-width:760px){.topnav .links{gap:3px}.topnav .links a{min-width:41px;padding-inline:4px}}
+@media (max-width:380px){.topnav .links a{min-width:38px;padding-inline:3px;font-size:10px}.topnav .links a .ni{width:17px;height:17px}}
