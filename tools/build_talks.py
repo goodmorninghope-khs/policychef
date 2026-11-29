@@ -37,17 +37,22 @@ for r in rows:
 
 done = [r for r in rows if r["kind"] != "예정"]
 photos = [r for r in rows if r["img"]]
-maxn = max(len(v) for v in years.values())
+maxn = max(sum(1 for r in v if r['kind']!='예정') for v in years.values())
 
 def figure(r, cls=""):
-    alt = f"{r['cap'] or r['title']} 현장의 김현성"
+    alt = r['cap'] or r['title']
     return (f'<figure class="tf {cls}"><img src="img/{esc(r["img"])}" alt="{esc(alt)}" loading="lazy">'
             f'<figcaption><b>{esc(r["d"])}</b> {esc(r["cap"] or r["title"])}</figcaption></figure>')
 
 def item(r):
     meta = " · ".join(esc(x) for x in [r["host"], r["aud"], r["place"]] if x)
     badge = f'<span class="k{" soon" if r["kind"]=="예정" else ""}">{esc(r["kind"])}</span>'
-    q = f'<p class="q">“{esc(r["quote"])}”</p>' if r["quote"] else ""
+    if r["quote"].startswith("말:"):
+        q = f'<p class="q">“{esc(r["quote"][2:])}”</p>'
+    elif r["quote"]:
+        q = f'<p class="note">{esc(r["quote"])}</p>'
+    else:
+        q = ""
     if r["yt"]:
         meta += (" · " if meta else "") + f'<a class="yt" href="https://www.youtube.com/watch?v={esc(r["yt"])}" target="_blank" rel="noopener">▶ 영상</a>'
     wd = f"<small>{r['wd']}</small>" if r["wd"] else ""
@@ -55,8 +60,8 @@ def item(r):
             f'<div><h3>{badge}{esc(r["title"])}</h3><p class="m">{meta}</p>{q}</div></li>')
 
 bars = "".join(
-    f'<a class="bar" href="#y{y}" style="--h:{max(6, round(len(v) / maxn * 100))}%">'
-    f'<span class="n">{len(v)}</span><span class="b"></span><span class="yr">{str(y)[2:]}</span></a>'
+    f'<a class="bar" href="#y{y}" style="--h:{max(6, round(sum(1 for r in v if r["kind"]!="예정") / maxn * 100))}%">'
+    f'<span class="n">{sum(1 for r in v if r["kind"]!="예정")}</span><span class="b"></span><span class="yr">{str(y)[2:]}</span></a>'
     for y, v in years.items())
 
 order = (
@@ -72,7 +77,7 @@ for y, v in years.items():
     strip = f'<div class="strip n{min(len(ph),3)}">{"".join(figure(r) for r in ph)}</div>' if ph else ""
     sections.append(
         f'<section class="yr-sec" id="y{y}"><header class="yh"><h2>{y}</h2>'
-        f'<span>{len(v)}자리</span></header>{strip}<ol class="tl">{"".join(item(r) for r in v)}</ol></section>')
+        f'<span>{sum(1 for r in v if r["kind"]!="예정")}자리{(" · 예정 " + str(sum(1 for r in v if r["kind"]=="예정"))) if any(r["kind"]=="예정" for r in v) else ""}</span></header>{strip}<ol class="tl">{"".join(item(r) for r in v)}</ol></section>')
 
 nav_links = ('<a href="index.html#talks">강연</a><a href="talks.html" aria-current="page">일지</a>'
              '<a href="index.html#topics">주제</a><a href="index.html#ttam">이야기</a><a href="question.html">물음</a>'
@@ -140,6 +145,7 @@ page = f"""<!doctype html>
 .t .m{{margin:3px 0 0;font-size:13px;color:var(--ink-soft);word-break:keep-all}}
 
 .t .yt{{color:var(--coral);font-weight:600;text-decoration:none;white-space:nowrap}}
+.t .note{{margin:6px 0 0;font-size:14px;color:var(--ink-soft)}}
 .t .q{{margin:6px 0 0;font-family:var(--display);font-size:16px;color:var(--ink)}}
 .t.has-img .dt::after{{content:"●";display:block;font-size:8px;color:var(--coral);margin-top:4px}}
 .lg-note{{margin:56px 0 0;padding:18px 20px;background:var(--paper-2);font-size:14px;line-height:1.7;color:var(--ink-soft);word-break:keep-all}}
