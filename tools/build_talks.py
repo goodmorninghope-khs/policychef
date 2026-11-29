@@ -12,8 +12,8 @@ for line in open(os.path.join(ROOT, "data/talks.tsv"), encoding="utf-8"):
     line = line.rstrip("\n")
     if not line.strip() or line.startswith("#"):
         continue
-    f = (line.split("\t") + [""] * 9)[:9]
-    d, kind, host, aud, title, place, img, cap, quote = [x.strip() for x in f]
+    f = (line.split("\t") + [""] * 10)[:10]
+    d, kind, host, aud, title, place, img, cap, quote, yt = [x.strip() for x in f]
     if host == "주최 확인 중":
         host = ""
     p = [int(x) for x in d.split(".")]
@@ -24,7 +24,7 @@ for line in open(os.path.join(ROOT, "data/talks.tsv"), encoding="utf-8"):
         title, host = host, ""
     rows.append(dict(d=d, key=key, y=p[0], md=md, wd=wd,
                      kind=kind, host=host, aud=aud, title=title, place=place,
-                     img=img, cap=cap, quote=quote))
+                     img=img, cap=cap, quote=quote, yt=yt))
 rows.sort(key=lambda r: r["key"])
 years = OrderedDict()
 for r in rows:
@@ -43,6 +43,8 @@ def item(r):
     meta = " · ".join(esc(x) for x in [r["host"], r["aud"], r["place"]] if x)
     badge = f'<span class="k{" soon" if r["kind"]=="예정" else ""}">{esc(r["kind"])}</span>'
     q = f'<p class="q">“{esc(r["quote"])}”</p>' if r["quote"] else ""
+    if r["yt"]:
+        meta += (" · " if meta else "") + f'<a class="yt" href="https://www.youtube.com/watch?v={esc(r["yt"])}" target="_blank" rel="noopener">▶ 영상</a>'
     wd = f"<small>{r['wd']}</small>" if r["wd"] else ""
     return (f'<li class="t{" has-img" if r["img"] else ""}"><div class="dt">{esc(r["md"])}{wd}</div>'
             f'<div><h3>{badge}{esc(r["title"])}</h3><p class="m">{meta}</p>{q}</div></li>')
@@ -129,6 +131,8 @@ page = f"""<!doctype html>
 .t .k{{display:inline-block;font-size:11px;font-weight:600;color:var(--teal);border:1px solid currentColor;border-radius:999px;padding:0 7px;margin-right:8px;vertical-align:2px;line-height:18px}}
 .t .k.soon{{color:#fff;background:var(--coral);border-color:var(--coral)}}
 .t .m{{margin:3px 0 0;font-size:13px;color:var(--ink-soft);word-break:keep-all}}
+
+.t .yt{{color:var(--coral);font-weight:600;text-decoration:none;white-space:nowrap}}
 .t .q{{margin:6px 0 0;font-family:var(--display);font-size:16px;color:var(--ink)}}
 .t.has-img .dt::after{{content:"●";display:block;font-size:8px;color:var(--coral);margin-top:4px}}
 .lg-note{{margin:56px 0 0;padding:18px 20px;background:var(--paper-2);font-size:14px;line-height:1.7;color:var(--ink-soft);word-break:keep-all}}
