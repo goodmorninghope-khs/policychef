@@ -1,8 +1,8 @@
 :root{
   --paper:#F5F8F7; --paper-2:#E9F0EE; --ink:#10302E; --ink-soft:#4E6563; --rule:#CFDCD9;
   --teal:#136B66; --coral:#D95B43; --amber:#D9962B; --sky:#2E6FA3;
-  --display:"Hahmlet","Nanum Myeongjo",serif;
-  --body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --display:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo",serif;
+  --body:"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,monospace;
 }
 @media (prefers-color-scheme: dark){
