@@ -738,3 +738,9 @@ figcaption{font-size:12.5px}
 .note-src{margin:10px 0 0;font-size:13px;line-height:1.7;color:var(--ink-soft);max-width:56ch;word-break:keep-all}
 @media (max-width:900px){.road-list{grid-template-columns:1fr 1fr;gap:26px 16px}.road-list li::after{display:none}}
 @media (max-width:520px){.road-list{grid-template-columns:1fr}.road-list figure{aspect-ratio:16/10}.road-end a{display:inline-block;margin:8px 14px 0 0}}
+
+/* 영상 분류 */
+.vfilter{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 18px}
+.vchip{font:inherit;font-size:14px;border:1px solid var(--rule);background:transparent;color:var(--ink);padding:5px 14px;border-radius:999px;cursor:pointer}
+.vchip span{font-family:var(--mono);font-size:11px;opacity:.7;margin-left:4px}
+.vchip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
