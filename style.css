@@ -521,8 +521,8 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .navin{max-width:1120px;margin-inline:auto;padding-block:14px}
 .brand{color:var(--cream);letter-spacing:-.02em}
 .brand i{color:var(--coral)}
-.links{gap:20px}
-.links a{color:var(--cream-60);font-size:13.5px;transition:color .2s}
+.links{gap:30px}
+.links a{color:var(--cream-60);font-size:15px;font-weight:600;letter-spacing:-.01em;transition:color .2s}
 .links a:hover{color:var(--cream)}
 .nav-cta{background:var(--cream);color:var(--night)!important;border:0!important;border-radius:999px;padding:8px 18px!important;font-size:13.5px;font-weight:600;text-decoration:none;transition:background .2s,transform .2s}
 .nav-cta:hover{background:var(--coral);color:#fff!important}

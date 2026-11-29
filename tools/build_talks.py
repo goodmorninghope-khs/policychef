@@ -79,10 +79,8 @@ for y, v in years.items():
         f'<section class="yr-sec" id="y{y}"><header class="yh"><h2>{y}</h2>'
         f'<span>{sum(1 for r in v if r["kind"]!="예정")}자리{(" · 예정 " + str(sum(1 for r in v if r["kind"]=="예정"))) if any(r["kind"]=="예정" for r in v) else ""}</span></header>{strip}<ol class="tl">{"".join(item(r) for r in v)}</ol></section>')
 
-nav_links = ('<a href="index.html#talks">강연</a><a href="talks.html" aria-current="page">일지</a>'
-             '<a href="index.html#topics">주제</a><a href="index.html#ttam">이야기</a><a href="question.html">물음</a>'
-             '<a href="index.html#pillars">점선면</a><a href="archive.html">아카이브</a><a href="words.html">단어들</a>'
-             '<a href="index.html#youtube">영상</a>')
+nav_links = ('<a href="index.html#road">길</a><a href="index.html#ttam">이야기</a>'
+             '<a href="talks.html" aria-current="page">특강 일지</a><a href="index.html#youtube">영상</a>')
 
 first, last = rows[0]["y"], rows[-1]["y"]
 page = f"""<!doctype html>
@@ -162,7 +160,7 @@ page = f"""<!doctype html>
     <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mmenu"><span></span></button>
   </div>
   <div class="mmenu" id="mmenu" hidden>
-    {nav_links}<a href="index.html#bio">약력</a><a class="cta" href="index.html#contact">강연 문의 →</a>
+    {nav_links}<a class="cta" href="index.html#contact">강연 문의 →</a>
   </div>
 </nav>
 
