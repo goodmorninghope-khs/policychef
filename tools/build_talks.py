@@ -26,6 +26,11 @@ for line in open(os.path.join(ROOT, "data/talks.tsv"), encoding="utf-8"):
                      kind=kind, host=host, aud=aud, title=title, place=place,
                      img=img, cap=cap, quote=quote, yt=yt))
 rows.sort(key=lambda r: r["key"])
+_seen = {}
+for r in rows:
+    base = "t" + "".join(f"{x:02d}" if i else str(x) for i, x in enumerate(r["key"]) if x)
+    _seen[base] = _seen.get(base, 0) + 1
+    r["aid"] = base if _seen[base] == 1 else f"{base}-{_seen[base]}"
 years = OrderedDict()
 for r in rows:
     years.setdefault(r["y"], []).append(r)
@@ -46,7 +51,7 @@ def item(r):
     if r["yt"]:
         meta += (" · " if meta else "") + f'<a class="yt" href="https://www.youtube.com/watch?v={esc(r["yt"])}" target="_blank" rel="noopener">▶ 영상</a>'
     wd = f"<small>{r['wd']}</small>" if r["wd"] else ""
-    return (f'<li class="t{" has-img" if r["img"] else ""}"><div class="dt">{esc(r["md"])}{wd}</div>'
+    return (f'<li class="t{" has-img" if r["img"] else ""}" id="{r["aid"]}"><div class="dt">{esc(r["md"])}{wd}</div>'
             f'<div><h3>{badge}{esc(r["title"])}</h3><p class="m">{meta}</p>{q}</div></li>')
 
 bars = "".join(
@@ -125,6 +130,8 @@ page = f"""<!doctype html>
 .strip figcaption b{{font-family:var(--mono);font-weight:500;color:var(--ink);margin-right:4px}}
 .tl{{list-style:none;margin:0;padding:0}}
 .t{{display:grid;grid-template-columns:72px 1fr;gap:4px 18px;padding:13px 0;border-bottom:1px solid var(--rule)}}
+.t{{scroll-margin-top:80px}}
+.t:target{{background:var(--paper-2)}}
 .t .dt{{font-family:var(--mono);font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums;padding-top:2px}}
 .t .dt small{{display:block;font-size:11px;color:var(--ink-soft)}}
 .t h3{{margin:0;font-size:16px;font-weight:600;line-height:1.55;word-break:keep-all}}
