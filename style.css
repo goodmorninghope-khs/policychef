@@ -776,3 +776,15 @@ figcaption{font-size:12.5px}
 .q-lineage li{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:baseline;font-family:var(--display);font-size:clamp(16px,1.7vw,19px);word-break:keep-all;padding-bottom:10px;border-bottom:1px dashed var(--rule)}
 .q-lineage li span{font-family:var(--mono);font-size:12px;color:var(--coral);letter-spacing:.02em}
 @media (max-width:520px){.q-lineage li{grid-template-columns:1fr;gap:2px}}
+.intro-kit{margin-top:22px;border-top:1px solid currentColor;border-color:rgba(127,127,127,.3);padding-top:14px;text-align:left}
+.intro-kit summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none}
+.intro-kit summary::-webkit-details-marker{display:none}
+.intro-kit summary::before{content:"＋ ";color:var(--coral)}
+.intro-kit[open] summary::before{content:"－ "}
+.intro-kit summary span{font-weight:500;font-size:13px;opacity:.7;margin-left:8px}
+.intro-item{margin-top:14px;padding:14px 16px;border-radius:12px;background:rgba(127,127,127,.08)}
+.intro-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.intro-h span{font-size:12.5px;opacity:.65}
+.intro-h .copy-btn{margin:0 0 0 auto}
+.intro-item p{margin:8px 0 0;font-size:15px;line-height:1.7;word-break:keep-all}
+.intro-note{font-size:13px;opacity:.7;margin-top:12px}
