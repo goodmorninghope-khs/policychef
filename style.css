@@ -138,6 +138,8 @@ figcaption{font-size:13px;color:var(--ink-soft);margin-top:8px}
 .talk .d small{display:block;font-family:var(--body);font-weight:500;font-size:12px;color:var(--ink-soft);margin-top:4px}
 .talk h3{margin:0 0 4px;font-size:17px;font-weight:600}
 .talk p{margin:0;font-size:14px;color:var(--ink-soft)}
+.talk .deck,.tl .m .deck{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--coral);text-decoration:none}
+.talk .deck:hover,.tl .m .deck:hover{text-decoration:underline}
 /* bio */
 .bio{display:grid;grid-template-columns:minmax(0,180px) 1fr;gap:36px;align-items:start}
 .portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
