@@ -744,3 +744,27 @@ figcaption{font-size:12.5px}
 .vchip{font:inherit;font-size:14px;border:1px solid var(--rule);background:transparent;color:var(--ink);padding:5px 14px;border-radius:999px;cursor:pointer}
 .vchip span{font-family:var(--mono);font-size:11px;opacity:.7;margin-left:4px}
 .vchip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* 맨 위 바로가기: 누르는 단추 (2026-11-29) */
+.topnav .nav-cta{display:none}
+.topnav .links{display:flex;gap:8px;align-items:center;flex-wrap:nowrap}
+.topnav .links a{display:inline-flex;align-items:center;gap:7px;padding:8px 14px 8px 12px;border:1px solid var(--cream-12,rgba(238,232,218,.12));border-radius:999px;background:rgba(238,232,218,.05);color:var(--cream-80,rgba(238,232,218,.8));font-size:14.5px;font-weight:600;letter-spacing:-.01em;line-height:1;text-decoration:none;transition:background .2s,border-color .2s,color .2s,transform .2s}
+.topnav .links a .ni{flex:none;opacity:.85}
+.topnav .links a:hover,.topnav .links a:focus-visible{background:rgba(238,232,218,.12);border-color:rgba(238,232,218,.3);color:var(--cream,#EEE8DA);transform:translateY(-1px)}
+.topnav .links a[aria-current="page"]{border-color:var(--coral);color:var(--cream,#EEE8DA)}
+.topnav .links a.nl-cta{background:var(--cream,#EEE8DA);border-color:var(--cream,#EEE8DA);color:var(--night,#0B1413);margin-left:6px}
+.topnav .links a.nl-cta:hover{background:#fff;color:var(--night,#0B1413)}
+@media (max-width:900px){.topnav .links a{padding:8px 11px;font-size:13.5px}}
+@media (max-width:760px){
+  .topnav .burger,.topnav .mmenu{display:none!important}
+  .topnav .links{display:flex!important;gap:4px}
+  .topnav .links a{flex-direction:column;gap:4px;padding:7px 6px 6px;min-width:46px;border-radius:12px;font-size:10.5px;font-weight:600}
+  .topnav .links a .ni{width:19px;height:19px}
+  .topnav .links a.nl-cta{margin-left:2px}
+  .topnav .links a.nl-cta span{font-size:0}.topnav .links a.nl-cta span::after{content:"문의";font-size:10.5px}
+  .topnav .brand{font-size:15px}
+}
+@media (max-width:400px){.topnav .brand{font-size:14px}.topnav .links a{min-width:42px;padding-inline:4px}}
+.topnav .links a span{white-space:nowrap}
+.topnav .brand{white-space:nowrap}
+@media (max-width:760px){.topnav .b-pre{display:none}.topnav .brand{font-size:17px}}
