@@ -770,3 +770,5 @@ figcaption{font-size:12.5px}
 @media (max-width:760px){.topnav .b-pre{display:none}.topnav .brand{font-size:17px}}
 @media (max-width:760px){.topnav .links{gap:3px}.topnav .links a{min-width:41px;padding-inline:4px}}
 @media (max-width:380px){.topnav .links a{min-width:38px;padding-inline:3px;font-size:10px}.topnav .links a .ni{width:17px;height:17px}}
+.copy-btn{font:inherit;font-size:13px;font-weight:600;padding:4px 10px;margin:4px 2px 0;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;opacity:.85}
+.copy-btn:hover{opacity:1}

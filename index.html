@@ -1027,7 +1027,7 @@
       <textarea class="f-field" name="message" placeholder="일정, 장소, 청중, 듣고 싶은 이야기 *" required></textarea>
       <button class="btn-submit" type="submit">메일로 보내기 <span aria-hidden="true">→</span></button>
       <p class="form-msg" id="form-msg" aria-live="polite"></p>
-      <p class="form-alt">메일 앱이 열리지 않으면 <a href="mailto:goodmorninghope@gmail.com">goodmorninghope@gmail.com</a>으로 바로 보내 주세요.</p>
+      <p class="form-alt">메일 앱이 열리지 않으면(카카오톡·페이스북 안에서 열었을 때 흔합니다) <a href="mailto:goodmorninghope@gmail.com">goodmorninghope@gmail.com</a>으로 보내 주세요. <button type="button" class="copy-btn" data-copy="goodmorninghope@gmail.com">주소 복사</button> <button type="button" class="copy-btn" id="copy-msg" hidden>문의 내용 복사</button></p>
     </form>
     <p class="contact-off" id="contact-off" hidden>문의 창구를 곧 엽니다. 그 사이에는 뉴스레터 「뜻땀때 소포」로 소식을 전합니다.</p>
   </div>
@@ -1062,9 +1062,16 @@ document.querySelectorAll('[data-k]').forEach(el=>{
     if(!d.get('name').trim()||!d.get('message').trim()){msg.textContent='이름과 문의 내용을 적어 주세요.';return}
     const subject='['+d.get('type')+'] '+d.get('name')+(d.get('org').trim()?' · '+d.get('org').trim():'');
     location.href='mailto:'+to+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(d.get('message'));
-    msg.textContent='메일 앱이 열립니다. 열리지 않으면 '+to+' 로 보내 주세요.';
+    msg.textContent='메일 앱이 열립니다. 열리지 않으면 아래 단추로 주소와 내용을 복사해 보내 주세요.';
+    const cm=document.getElementById('copy-msg'); cm.hidden=false; cm.dataset.copy=subject+'\n\n'+d.get('message');
   });
 })();
+// 복사 단추: 앱 안 브라우저에서 메일 앱이 안 열릴 때
+document.addEventListener('click',e=>{const b=e.target.closest('.copy-btn');if(!b)return;const t=b.dataset.copy||'';
+  const done=()=>{const o=b.textContent;b.textContent='복사했습니다';setTimeout(()=>b.textContent=o,1600)};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,()=>fallback())}else fallback();
+  function fallback(){const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(_){}ta.remove()}
+});
 </script>
 <script src="site.js"></script>
 </body>
