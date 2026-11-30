@@ -853,3 +853,10 @@ body .guide a{display:block;margin:6px 0 0;color:var(--teal);font-size:13px;whit
 @media (prefers-reduced-motion:no-preference){.guide a:hover{text-decoration:underline}}
 li.t{scroll-margin-top:96px}
 li.t:target{background:color-mix(in srgb,var(--teal) 10%,transparent);border-radius:10px}
+/* 해찰이 모서리 장식: 길(불)·물음의 계보(물) 머리 오른쪽 아래, 밑줄 너머로 고개만 내민다 */
+.has-peek{position:relative}
+.has-peek .peek{position:absolute;bottom:0;right:0;width:50px;height:auto;pointer-events:none;z-index:1}
+.q-head.has-peek h1{padding-right:68px}
+.q-head.has-peek{border-bottom:1px solid var(--rule)}
+@media (min-width:760px){.has-peek .peek{width:80px}.q-head.has-peek h1{padding-right:90px}}
+@media (min-width:1100px){.has-peek .peek{width:92px}}
