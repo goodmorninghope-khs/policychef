@@ -779,6 +779,7 @@ figcaption{font-size:12.5px}
 .q-lineage li{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:baseline;font-family:var(--display);font-size:clamp(16px,1.7vw,19px);word-break:keep-all;padding-bottom:10px;border-bottom:1px dashed var(--rule)}
 .q-lineage li span{font-family:var(--mono);font-size:12px;color:var(--coral);letter-spacing:.02em}
 @media (max-width:520px){.q-lineage li{grid-template-columns:1fr;gap:2px}}
+.q-two p{margin:0}.q-two p+p{margin-top:8px}.q-two i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--coral);margin-right:10px;vertical-align:.15em}
 .intro-kit{margin-top:22px;border-top:1px solid currentColor;border-color:rgba(127,127,127,.3);padding-top:14px;text-align:left}
 .intro-kit summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none}
 .intro-kit summary::-webkit-details-marker{display:none}
