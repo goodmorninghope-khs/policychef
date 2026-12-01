@@ -22,6 +22,10 @@ body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:
 .wrap{max-width:880px;margin-inline:auto}
 a{color:var(--teal)}
 :focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+main:focus{outline:none}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:8px;font-size:14px;text-decoration:none}
+.skip:focus{top:12px}
+a,button,label{touch-action:manipulation}
 
 /* hero */
 .hero{padding-block:72px 56px;display:grid;gap:28px}
@@ -325,11 +329,12 @@ figcaption{font-size:13px;color:var(--ink-soft);margin-top:8px}
 .f-field{width:100%;font:inherit;font-size:15px;color:var(--ink);background:var(--paper);border:1.5px solid transparent;border-radius:12px;padding:12px 15px;outline:none;transition:border-color .2s}
 .f-field::placeholder{color:var(--ink-soft);opacity:.7}
 .f-field:focus{border-color:var(--coral)}
+.f-field:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
 textarea.f-field{min-height:130px;resize:vertical}
 .chips{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .chips legend{float:left;font-size:13px;font-weight:600;color:var(--ink-soft);margin-right:6px}
 .type-chip input{position:absolute;opacity:0;pointer-events:none}
-.type-chip span{display:inline-block;cursor:pointer;font-size:13px;font-weight:600;padding:6px 15px;border-radius:999px;border:1.5px solid var(--rule);background:var(--paper);color:var(--ink-soft);transition:all .18s}
+.type-chip span{display:inline-block;cursor:pointer;font-size:13px;font-weight:600;padding:6px 15px;border-radius:999px;border:1.5px solid var(--rule);background:var(--paper);color:var(--ink-soft);transition:background .18s,border-color .18s,color .18s}
 .type-chip span:hover{border-color:var(--coral);color:var(--coral)}
 .type-chip input:checked + span{background:var(--coral);border-color:var(--coral);color:#fff}
 .type-chip input:focus-visible + span{outline:2px solid var(--coral);outline-offset:2px}
