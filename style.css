@@ -396,6 +396,7 @@ textarea.f-field{min-height:130px;resize:vertical}
 .cover-photo{margin:0;max-width:100%}
 .cover-photo img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
 @media (max-width:720px){.cover-photo{max-width:220px}}
+@media (prefers-color-scheme: dark){.cover-photo img{mix-blend-mode:normal;border-radius:12px}}
 
 /* contact fallback */
 .form-alt{margin:14px 0 0;font-size:13px;color:var(--ink-soft);text-align:center}
