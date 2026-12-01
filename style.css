@@ -65,7 +65,7 @@ section.part{padding-block:64px 8px}
 .recipe{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:13px}
 .recipe span{color:var(--ink)}
 .recipe i{font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--amber);margin-right:6px}
-.scene.fail h3::after{content:"징비";font-size:11px;font-weight:600;color:var(--coral);border:1px solid var(--coral);border-radius:3px;padding:0 6px;margin-left:10px;vertical-align:3px}
+.scene.fail h3 .fail-tag{font-size:11px;font-weight:600;color:var(--coral);border:1px solid var(--coral);border-radius:3px;padding:0 6px;margin-left:6px;vertical-align:3px}
 
 /* book */
 .book{display:grid;grid-template-columns:minmax(0,200px) 1fr;gap:36px;align-items:start}
