@@ -860,3 +860,22 @@ li.t:target{background:color-mix(in srgb,var(--teal) 10%,transparent);border-rad
 .q-head.has-peek{border-bottom:1px solid var(--rule)}
 @media (min-width:760px){.has-peek .peek{width:80px}.q-head.has-peek h1{padding-right:90px}}
 @media (min-width:1100px){.has-peek .peek{width:92px}}
+
+/* 점선면 · 분야별 강연 자료 접시 (tools/build_pillars.py가 채움) */
+.pillar a.sig{display:inline-block;text-decoration:none;color:var(--ink)}
+.pillar a.sig:hover{text-decoration:underline;text-underline-offset:3px}
+.plates{margin-top:14px;display:grid;gap:8px;max-width:640px}
+.meter{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;color:var(--ink-soft)}
+.meter i{width:11px;height:11px;border-radius:50%;border:1.5px solid currentColor;opacity:.45;transition:transform .3s}
+.meter i.f{background:currentColor;opacity:1}
+.meter span{margin-left:6px}
+.pillar[data-k="sotong"] .meter i{color:var(--teal)}
+.pillar[data-k="minsaeng"] .meter i{color:var(--coral)}
+.pillar[data-k="digital"] .meter i{color:var(--amber)}
+.pillar[data-k="global"] .meter i{color:var(--sky)}
+.pillar[data-k="leader"] .meter i{color:var(--ink)}
+.plate{display:flex;align-items:baseline;gap:12px;padding:9px 12px;border:1px solid var(--rule);border-radius:10px;text-decoration:none;color:var(--ink);background:var(--paper);font-size:14.5px;line-height:1.45;transition:border-color .2s,transform .2s}
+.plate:hover{border-color:currentColor;transform:translateX(2px)}
+.plate time{font-family:var(--mono);font-size:12px;color:var(--ink-soft);white-space:nowrap}
+.plate small{display:block;font-size:12.5px;color:var(--ink-soft)}
+.plate::after{content:"↗";margin-left:auto;color:var(--coral)}
