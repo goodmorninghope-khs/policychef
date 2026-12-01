@@ -46,7 +46,7 @@ def figure(r, cls=""):
 
 def item(r):
     meta = " · ".join(esc(x) for x in [r["host"], r["aud"], r["place"]] if x)
-    badge = f'<span class="k{" soon" if r["kind"]=="예정" else ""}">{esc(r["kind"])}</span>'
+    badge = f'<span class="k{" soon" if r["kind"]=="예정" else ""}">{esc(r["kind"])}</span> '
     if r["quote"].startswith("말:"):
         q = f'<p class="q">“{esc(r["quote"][2:])}”</p>'
     elif r["quote"]:
@@ -95,6 +95,7 @@ page = f"""<!doctype html>
 <meta property="og:image" content="https://policychef.vercel.app/img/event/bangjeonghwan-lecture-2026.jpg">
 <meta property="og:url" content="https://policychef.vercel.app/talks.html">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://policychef.vercel.app/talks.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>특강 일지 · 정책셰프 김현성</title>
 <style>html{{color-scheme:light}}body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}</style>
