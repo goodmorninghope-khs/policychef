@@ -67,7 +67,7 @@ bars = "".join(
     for y, v in years.items())
 
 order = (
-    "event/bangjeonghwan-lecture-2026.jpg", "talks/gwangju-seogu-2026.jpg",
+    "event/semas-lecture-2026.jpg", "event/bangjeonghwan-lecture-2026.jpg", "talks/gwangju-seogu-2026.jpg",
     "talks/gwangju-kyungchong-2023.jpg", "life/lecture-daejeon-2017.jpg",
     "event/sodam-concert-2026.jpg", "talks/assembly-delivery-2024.jpg")
 mosaic_pick = sorted([r for r in photos if r["img"] in order], key=lambda r: order.index(r["img"]))
