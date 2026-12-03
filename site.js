@@ -32,7 +32,14 @@
     if(ticks[i]){ticks[i].classList.remove('done');void ticks[i].offsetWidth;ticks[i].classList.add('on')}
     y.textContent=imgs[i].dataset.y; t.textContent=imgs[i].dataset.cap;
   };
-  const run=()=>{clearInterval(timer);timer=setInterval(()=>show(i+1),5000)};
+  let paused=false;
+  const run=()=>{clearInterval(timer);if(!paused)timer=setInterval(()=>show(i+1),5000)};
   document.addEventListener('visibilitychange',()=>document.hidden?clearInterval(timer):run());
+  const pb=box.querySelector('.slide-pause');
+  if(pb){pb.hidden=false;pb.addEventListener('click',()=>{
+    paused=!paused;box.classList.toggle('paused',paused);pb.setAttribute('aria-pressed',paused);
+    pb.setAttribute('aria-label',paused?'사진 넘김 다시 시작':'사진 넘김 멈추기');
+    paused?clearInterval(timer):run();
+  })}
   run();
 })();
