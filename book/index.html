@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="『소상공인을 버린 AI』의 각 장을 눌러 보고, 뜯어 보고, 직접 서 보며 읽는 쪽지 묶음.">
+<meta property="og:title" content="소상공인을 버린 AI — 만져 보는 쪽지">
+<meta property="og:description" content="치킨 한 마리 영수증을 뜯고, 키오스크 앞에 서 보고, 119에 신고할 수 없는 불을 신고해 보세요.">
+<meta property="og:image" content="https://policychef.vercel.app/img/fb-book-cover.jpg">
+<meta property="og:url" content="https://policychef.vercel.app/book/">
+<title>소상공인을 버린 AI — 만져 보는 쪽지</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+KR:wght@500;700&family=Yeon+Sung&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE  책의 목소리 그대로. 짧고 단정하게.
+IDEA   표지의 세로 틈 — 틈 하나가 장 하나. 열린 틈으로 골목을 들여다본다.
+PICTURE 표지 실물 + 열네 개의 틈이 놓인 차례.
+COLOUR 먹색 #0d0f0e · 민트 #2ED3A0 · 연두 #E4EE8E · 레드 #E5483B.
+TYPE   Noto Sans KR 900 · Noto Serif KR · Yeon Sung.
+*/
+:root{color-scheme:dark;--bg:#0d0f0e;--bg2:#151917;--ink:#eef2ee;--mute:#9aa59f;--line:#2a312d;--mint:#2ED3A0;--lime:#E4EE8E;--red:#E5483B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.band{padding:clamp(32px,5vw,72px) max(6vw,18px);max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;font-weight:900;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}a{color:var(--mint)}
+.mute{color:var(--mute)}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center;min-height:min(88vh,760px)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1;max-width:320px}}
+.hero h1{font-size:clamp(40px,6.4vw,76px)}
+.hero h1 b{color:var(--mint)}
+.hero .sub{font-family:"Noto Serif KR",serif;font-size:clamp(19px,2.2vw,24px);color:var(--lime);margin-top:14px}
+.hero .lead{margin-top:20px;max-width:34em;color:#d3dad5}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--mint);color:var(--mint);text-decoration:none;font-weight:700}
+.btn.fill{background:var(--mint);color:#06110c}
+.btn:focus-visible,.ch:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.hero figure{margin:0;justify-self:center}
+.hero img{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 50px rgba(0,0,0,.6))}
+.slits{display:flex;gap:6px;align-items:center;height:56px;margin-top:30px}
+.slits i{width:10px;border-radius:10px;background:var(--mint);opacity:.85;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scaleY(.55);opacity:.4}}
+</style>
+<header class="band hero">
+  <div>
+    <p class="mute">만져 보는 쪽지 · 한 장(章)에 쪽지 한 묶음</p>
+    <h1><b>소</b>상공인을<br>버린 AI</h1>
+    <p class="sub">600만 다윗들의 디지털 권리를 묻다</p>
+    <p class="lead">책의 각 장을 눌러 보고, 뜯어 보고, 직접 서 보며 읽습니다. 치킨 한 마리 영수증을 한 줄씩 뜯고, 키오스크 앞에 서 보고, 119에 신고할 수 없는 불을 신고해 보세요.</p>
+    <div class="cta"><a class="btn fill" href="ch01/index.html">1장부터 열기</a><a class="btn" href="#toc">차례 보기</a></div>
+    <div class="slits" aria-hidden="true" id="slits"></div>
+  </div>
+  <figure><img src="assets/cover.webp" alt="『소상공인을 버린 AI』 표지 — 김현성 지음, 더봄"></figure>
+</header>
+
+<style>
+.idea{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+@media(max-width:760px){.idea{grid-template-columns:minmax(0,1fr)}}
+.idea div{background:var(--bg);padding:26px}
+.idea .k{font:900 44px/1 "Noto Sans KR";color:var(--mint)}
+.idea .k small{font:700 18px "Noto Serif KR";color:var(--mute);margin-left:8px}
+.idea p{margin-top:12px;color:#d3dad5}
+</style>
+<section class="band">
+  <div class="idea">
+    <div><span class="k">뜻<small>志</small></span><p>‘다 그래’를 ‘바꾸자’로. 불이 났고, 규칙으로 끈다.</p></div>
+    <div><span class="k">땀<small>汗</small></span><p>서울, 유통센터, 광주, 그리고 징비록. 했다는 것으로 하겠다는 것을 증거한다.</p></div>
+    <div><span class="k">때<small>時</small></span><p>디지털 권리장전과 소무 10조. 나라가 못하면 나라도.</p></div>
+  </div>
+</section>
+
+<style>
+.part{margin-top:44px}
+.part h2{font-size:clamp(26px,3.4vw,38px);display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.part h2 span{font:500 17px "Noto Serif KR";color:var(--mute)}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:18px}
+.ch{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px 22px 22px 52px;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--ink);min-height:150px;background:var(--bg2)}
+.ch::before{content:"";position:absolute;left:20px;top:22px;bottom:22px;width:10px;border-radius:10px;background:#2a312d}
+.ch.open::before{background:var(--mint)}
+.ch.open{border-color:#2f5f4e}
+.ch.open:hover{border-color:var(--mint)}
+.ch .n{font-size:14px;color:var(--mute)}
+.ch h3{font-size:21px;line-height:1.3}
+.ch p{font-size:15px;color:var(--mute)}
+.ch .go{margin-top:auto;font-weight:700;font-size:15px;color:var(--mint)}
+.ch .soon{margin-top:auto;font-size:14px;color:#6c7671}
+</style>
+<section class="band" id="toc">
+  <h2 style="font-size:clamp(30px,4vw,46px)">열네 개의 틈</h2>
+  <p class="mute" style="margin-top:10px">틈 하나가 장 하나입니다. 열린 틈부터 들여다보세요. 나머지는 차례로 열립니다.</p>
+  <div id="parts"></div>
+</section>
+
+<style>
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center;border-top:1px solid var(--line)}
+@media(max-width:760px){.book{grid-template-columns:minmax(0,1fr)}}
+.book .hand{font-family:"Yeon Sung",cursive;font-size:clamp(28px,4vw,44px);color:var(--lime);line-height:1.3}
+.book ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--mute)}
+.book img{width:100%;max-width:420px;border-radius:14px;display:block}
+footer{padding:28px max(6vw,18px) 40px;max-width:1240px;margin:0 auto;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+<section class="band book">
+  <div>
+    <p class="mute">쪽지는 맛보기, 전부는 책에</p>
+    <p class="hand">"진짜 소버린 AI는<br>소상공인이 주인인 AI다."</p>
+    <ul><li>김현성 지음</li><li>더봄</li><li>2026</li><li>2쇄</li></ul>
+    <p style="margin-top:18px">27년 동안 공익광고, 서울시정, 소상공인 디지털 전환, 골목경제의 현장을 오간 정책셰프의 기록입니다. <a href="https://policychef.vercel.app">저자 프로필과 특강 일지</a></p>
+  </div>
+  <img src="assets/author.webp" width="800" height="533" alt="서가 앞에 선 저자 김현성" loading="lazy">
+</section>
+<footer>← → 로 넘기고, F 로 전체 화면. 휴대폰에서는 가로 화면을 권합니다. 쪽지의 수치와 사례는 책 원고를 따랐습니다.</footer>
+
+<script>
+{
+const P = [
+  { k: '프롤로그', s: '', c: [{ n: '프롤로그', t: '“소버린이요? 소상공인을 버린 AI 아닌가요?”', d: '2025년 6월, 광주. 나는 디지털 실학자다.' }] },
+  { k: '1부 뜻(志)', s: '다 그래? 바꾸자!', c: [
+    { n: '1장', t: '불이 났다', d: '불공정, 불의, 불안. 냄새 없는 세 개의 불.', h: 'ch01/index.html' },
+    { n: '2장', t: '규칙으로 끈다', d: '뗏목을 이고 산을 오르는 사람들, 적기조례, 심판이 선수복을 입고 뛴다.' },
+    { n: '3장', t: '개인의 규칙: 종속에서 연결로', d: '네 번의 해방, 1,000명의 팬, 다윗의 물맷돌.' },
+    { n: '4장', t: '사회의 규칙: 신청에서 발견으로', d: '신청 0명, 탑승 1,200명. 무영등을 켜라.' },
+    { n: '5장', t: '국가의 규칙: 공급에서 수요로', d: '아이폰의 진짜 아버지, 낙수가 아니라 분수, 다윗의 디딤돌.' }] },
+  { k: '2부 땀(汗)', s: '해봤더니 됩니다', c: [
+    { n: '6장', t: '서울: 사회의 룰을 바꾸다', d: '30억 건의 통화 데이터와 올빼미버스, 소셜특별시.' },
+    { n: '7장', t: '유통센터: 개인의 룰을 바꾸다', d: '디지털 경제백신 하이파이브, 54,000개의 얼굴들.' },
+    { n: '8장', t: '광주: 국가의 룰을 바꾸다', d: '지산D소, 수요혁신의 실험.' },
+    { n: '9장', t: '징비록: 실패를 기록해야 역사가 된다', d: '개인의 무지, 사회의 단절, 국가의 방임.' }] },
+  { k: '3부 때(時)', s: '지금 아니면 언제', c: [
+    { n: '10장', t: '디지털 권리장전', d: '알 권리부터 공정할 권리까지, 열 가지 권리.' },
+    { n: '11장', t: '소무(小務) 10조', d: '기준국가의 열 가지 해법.' },
+    { n: '12장', t: '기준국가: 물줄기가 돌아갔다', d: '2030년, 순자 씨의 어떤 하루.' }] },
+  { k: '에필로그', s: '', c: [{ n: '에필로그', t: '물음표는 낚싯바늘이다', d: '씨앗 속 사과는 셀 수 없다.' }] }
+];
+const esc = s => s.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+const card = c => c.h
+  ? `<a class="ch open" href="${c.h}"><span class="n">${esc(c.n)} · 쪽지 16장</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="go">열기 →</span></a>`
+  : `<div class="ch"><span class="n">${esc(c.n)}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="soon">곧 열립니다</span></div>`;
+document.getElementById('parts').innerHTML = P.map(p => `<div class="part"><h2>${esc(p.k)}${p.s ? `<span>${esc(p.s)}</span>` : ''}</h2><div class="chs">${p.c.map(card).join('')}</div></div>`).join('');
+const h = [28, 44, 20, 52, 36, 48, 24, 56, 32, 40, 18, 46, 30, 50];
+document.getElementById('slits').innerHTML = h.map((v, i) => `<i style="height:${v}px;animation-delay:${i * .15}s;${i ? 'background:#3d4a44' : ''}"></i>`).join('');
+}
+</script>
+</body>
+</html>

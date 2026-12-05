@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1장. 불이 났다 — 소상공인을 버린 AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+KR:wght@500;700&family=Yeon+Sung&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/deck.css">
+</head>
+<body>
+<main class="deck" aria-label="1장 쪽지 묶음">
+
+<!-- 01 표지 -->
+<style>
+.s-cover{background:radial-gradient(ellipse at 78% 60%,rgba(229,72,59,.16),transparent 55%)}
+.flame{width:min(42vw,320px);height:auto;position:absolute;right:max(6vw,20px);bottom:12vh;opacity:.9}
+.flame path{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900}
+.slide.here .flame path{animation:draw 2.4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(max-width:600px){.flame{position:static;width:150px;align-self:flex-end}}
+</style>
+<section class="slide s-cover" data-t="표지">
+  <p class="eyebrow fade">PART 1 뜻(志) · 1장</p>
+  <h1 class="fade">불이 났다</h1>
+  <p class="lead fade">연기도 없다. 냄새도 없다. 사이렌도 울리지 않는다.<br>그 불은 지금, 골목에서 타고 있다.</p>
+  <svg class="flame" viewBox="0 0 200 260" aria-hidden="true"><path d="M100 250c-55 0-85-38-80-88 4-38 30-58 38-92 18 22 20 44 14 66 16-10 28-36 26-70 30 26 62 70 62 112 0 44-28 72-60 72z"/><path d="M100 250c-22 0-36-16-34-38 2-20 18-30 22-48 14 14 20 30 18 44 8-6 14-16 14-28 12 14 18 28 16 42-2 18-16 28-36 28z"/><path d="M20 254h160"/></svg>
+</section>
+
+<!-- 02 불꽃놀이와 골목 -->
+<style>
+.split{display:grid;grid-template-rows:auto auto;border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:780px}
+.split>div{padding:18px 22px}
+.split .up{background:linear-gradient(180deg,#14201b,#101614)}
+.split .down{background:#0a0b0a;border-top:1px dashed #3a2a26;transition:background .6s}
+.split.dark .down{background:#2a1512}
+.split li{margin:4px 0}.split ul{margin:8px 0 0;padding-left:1.1em}
+.split .down ul{opacity:0;max-height:0;overflow:hidden;transition:opacity .5s,max-height .5s}
+.split.dark .down ul{opacity:1;max-height:220px}
+</style>
+<section class="slide" data-t="화려한 불빛, 보이지 않는 그을음">
+  <p class="eyebrow">1-1 화려한 불빛, 보이지 않는 그을음</p>
+  <h2>빛이 강할수록<br>그늘은 깊어진다</h2>
+  <div class="split" id="split">
+    <div class="up"><b class="mint">고가도로 위 · 불꽃놀이</b>
+      <ul><li>소버린 AI에 9조 원을 쏟겠다는 선언</li><li>반도체 수출 신기록, 초연결 사회</li><li>손가락 몇 번이면 새벽에 오는 식재료</li></ul></div>
+    <div class="down"><b class="red">그 아래 골목 · 냄새 없는 화재</b>
+      <ul><li>팔수록 손해라는 사장님의 계산기</li><li>정산금이 사라진 청년 창업가의 통장</li><li>키오스크 앞에서 돌아선 할머니의 뒷모습</li></ul></div>
+  </div>
+  <div class="row"><button class="btn" id="look">고가도로 아래를 본다</button><span class="note">불은 늘 낮은 곳에서 먼저 붙는다.</span></div>
+</section>
+
+<!-- 03 비는 공평하게 -->
+<style>
+.rain{position:absolute;inset:0;pointer-events:none;opacity:.35;background-image:repeating-linear-gradient(105deg,transparent 0 22px,rgba(160,200,190,.25) 22px 23px);background-size:60px 60px;animation:rain 1.2s linear infinite}
+@keyframes rain{to{background-position:-14px 60px}}
+</style>
+<section class="slide alt" data-t="비는 공평하게 내렸지만">
+  <div class="rain" aria-hidden="true"></div>
+  <p class="eyebrow">영화 〈기생충〉의 장대비</p>
+  <p class="q fade">언덕 위 저택에서는 폭죽이 터졌고,<br>반지하 집에서는 하수가 역류했다.</p>
+  <h2 class="fade">비는 공평하게 내렸지만<br><span class="red">피해는 공평하지 않았다</span></h2>
+  <p class="lead fade">디지털 전환도 그렇다. 같은 기술, 같은 플랫폼, 같은 AI.<br>누구에게는 편리한 내일, 누구에게는 버티기 힘든 오늘.</p>
+</section>
+
+<!-- 04 세 개의 불 -->
+<style>
+.fires{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:900px}
+@media(max-width:640px){.fires{grid-template-columns:minmax(0,1fr)}}
+.fire{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:16px;padding:20px;min-height:150px;display:flex;flex-direction:column;gap:8px;transition:border-color .3s,background .3s}
+.fire:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.fire .k{font:900 clamp(40px,6vw,64px)/1 "Noto Sans KR";color:#3b4440;transition:color .3s}
+.fire .d{color:var(--mute);font-size:15px;opacity:0;transition:opacity .3s}
+.fire.on{border-color:var(--red);background:rgba(229,72,59,.08)}.fire.on .k{color:var(--red)}.fire.on .d{opacity:1;color:var(--ink)}
+</style>
+<section class="slide" data-t="세 개의 불(不)">
+  <p class="eyebrow">이 장에서 말하는 불은 실제 화재가 아니다</p>
+  <h2>불(不)이 동시에 붙었다</h2>
+  <div class="fires">
+    <button class="fire" type="button"><span class="k">불공정</span><span class="d">팔수록 손해라는 말. 심판이 한쪽 편을 드는 경기장.</span></button>
+    <button class="fire" type="button"><span class="k">불의</span><span class="d">사람이 죽고 정보가 털려도 아무도 책임지지 않는다.</span></button>
+    <button class="fire" type="button"><span class="k">불안</span><span class="d">키오스크 앞에서 돌아서는 사람들. 존엄이 탄다.</span></button>
+  </div>
+  <p class="note">눌러서 불을 붙여 보세요.</p>
+</section>
+
+<!-- 05 치킨 한 마리 영수증 -->
+<style>
+.rcpt{background:#f4f1e8;color:#1b1b18;border-radius:6px;padding:22px 22px 18px;font:15px/1.7 "Noto Sans KR";max-width:360px;width:100%;box-shadow:0 18px 40px rgba(0,0,0,.4);position:relative}
+.rcpt::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:radial-gradient(circle at 6px 0,#f4f1e8 6px,transparent 6.5px) 0 0/12px 10px repeat-x}
+.rcpt h3{margin:0 0 6px;font-size:16px;text-align:center}
+.rcpt .ln{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rcpt .cut{color:#b3261e;opacity:.15;transition:opacity .35s}.rcpt .cut.show{opacity:1}
+.rcpt hr{border:0;border-top:1px dashed #9a958a;margin:8px 0}
+.rcpt .tot{font-weight:900;font-size:18px}
+.meter{height:14px;border-radius:7px;background:#26302b;overflow:hidden;max-width:420px}
+.meter i{display:block;height:100%;width:0;background:var(--red);transition:width .5s}
+</style>
+<section class="slide alt" data-t="팔수록 손해라는 말">
+  <p class="eyebrow">1-2 불공정의 불 · 광주 첨단 2지구 치킨집 최 사장</p>
+  <div class="grid2">
+    <div class="rcpt" aria-live="polite">
+      <h3>후라이드 치킨 1마리 · 배달</h3>
+      <div class="ln"><span>판매가</span><b>12,900원</b></div><hr>
+      <div class="ln cut"><span>배달비</span><span>− 3,400원</span></div>
+      <div class="ln cut"><span>중개 수수료</span><span>− 1,006원</span></div>
+      <div class="ln cut"><span>결제 수수료</span><span>− 327원</span></div>
+      <div class="ln cut"><span>부가세</span><span>− 473원</span></div><hr>
+      <div class="ln tot"><span>사장님 손에</span><span id="left">12,900원</span></div>
+      <div class="ln" style="font-size:13px;color:#6b675e"><span>닭·기름·임대료·인건비는 아직 빼지 않았다</span></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <h2>한 마리 팔 때마다<br><span class="red" id="pct">0%</span>가 먼저 빠진다</h2>
+      <div class="meter"><i id="pbar"></i></div>
+      <div class="row"><button class="btn" id="tear">영수증을 한 줄씩 뜯는다</button></div>
+      <p class="hand">"내가 사장인지 플랫폼 직원인지 모르겠어."</p>
+    </div>
+  </div>
+</section>
+
+<!-- 06 월 계산 -->
+<style>
+.mbar{display:grid;gap:10px;max-width:760px}
+.mrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:12px;align-items:center;font-size:15px}
+.mrow .b{height:22px;border-radius:4px;background:#2a312d;overflow:hidden}.mrow .b i{display:block;height:100%;width:0;transition:width .9s}
+.mrow .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+<section class="slide" data-t="매출은 늘었는데 통장은 줄었다">
+  <p class="eyebrow">최 사장의 한 달 · 새벽 4시 시작, 하루 20시간, 한 달에 쉬는 날 이틀</p>
+  <h2>매출은 3년 새 500만 원 늘었다.<br>통장 잔액은 <span class="red">줄었다</span>.</h2>
+  <div class="mbar" id="mbar">
+    <div class="mrow"><span>월 매출</span><span class="b"><i data-w="100" style="background:var(--mint)"></i></span><span class="v">4,500만</span></div>
+    <div class="mrow"><span>중개 수수료</span><span class="b"><i data-w="7.8" style="background:var(--red)"></i></span><span class="v">350만</span></div>
+    <div class="mrow"><span>배달 대행비</span><span class="b"><i data-w="7.8" style="background:var(--red)"></i></span><span class="v">350만</span></div>
+    <div class="mrow"><span>상단 노출 광고</span><span class="b"><i data-w="3.3" style="background:var(--red)"></i></span><span class="v">150만</span></div>
+  </div>
+  <p class="lead">닭값, 기름값, 임대료를 내기도 전에 <b class="red">850만 원</b>이 플랫폼 쪽으로 먼저 흘러간다.</p>
+</section>
+
+<!-- 07 디지털 소작농 -->
+<style>
+.swap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:760px}
+@media(max-width:560px){.swap{grid-template-columns:minmax(0,1fr)}}
+.sw{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.sw:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.sw .a{display:block;font-size:14px;color:var(--mute)}
+.sw .w{display:block;font:900 clamp(26px,3.4vw,36px)/1.2 "Noto Sans KR";margin-top:6px}
+.sw.on{border-color:var(--mint)}.sw.on .w{color:var(--mint)}
+</style>
+<section class="slide alt" data-t="디지털 소작농">
+  <p class="eyebrow">부산 해운대 피자집 사장님</p>
+  <p class="q">"저는 제 가게의 주인이 아닙니다.<br>플랫폼의 <mark>디지털 소작농</mark>입니다."</p>
+  <p class="lead">지주의 이름만 바뀌었을 뿐, 구조는 같다. 눌러서 바꿔 보세요.</p>
+  <div class="swap">
+    <button class="sw" type="button" data-n="플랫폼"><span class="a">그때</span><span class="w">땅</span></button>
+    <button class="sw" type="button" data-n="데이터"><span class="a">그때</span><span class="w">쌀</span></button>
+    <button class="sw" type="button" data-n="알고리즘"><span class="a">그때</span><span class="w">마름</span></button>
+  </div>
+  <p class="note">떠나면 평점 4.8, 리뷰 3,000개가 0이 된다. 단골 정보도 들고 나갈 수 없다.</p>
+</section>
+
+<!-- 08 폐업 100만 -->
+<style>
+.shops{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;max-width:720px}
+@media(max-width:560px){.shops{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.shop{aspect-ratio:3/4;border-radius:6px 6px 2px 2px;background:#1d2622;position:relative;overflow:hidden;border:1px solid #2f3a35}
+.shop::before{content:"";position:absolute;left:12%;right:12%;top:14%;height:10%;border-radius:2px;background:var(--lime);opacity:.85;transition:opacity .4s}
+.shop::after{content:"";position:absolute;left:0;right:0;top:0;height:0;background:repeating-linear-gradient(#59625d 0 5px,#434b47 5px 7px);transition:height .7s}
+.shop.shut::after{height:100%}.shop.shut::before{opacity:0}
+</style>
+<section class="slide" data-t="폐업 100만 명">
+  <p class="eyebrow">2024년, 역사상 처음</p>
+  <div class="row" style="align-items:baseline"><span class="big red" id="close">0</span><span class="lead">명이 문을 닫았다</span></div>
+  <div class="shops" id="shops"></div>
+  <div class="row"><button class="btn" id="year">10곳이 문을 열었다, 1년 뒤</button><span class="note">10곳이 열 때 8곳이 닫혔다. 폐업 당시 평균 빚 1억 236만 원.</span></div>
+  <p class="lead">심판이 한쪽 편을 드는 경기장에서 공정한 승부를 요구하는 것은 폭력이다.</p>
+</section>
+
+<!-- 09 카나리아 -->
+<style>
+.canary{width:min(240px,40vw);height:auto}
+.canary path,.canary circle{fill:none;stroke:var(--lime);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.canary g{transform-origin:110px 150px;transition:transform 1.2s cubic-bezier(.5,0,.3,1.4)}
+.slide.here .canary g{transform:rotate(-80deg) translate(-30px,40px)}
+.nums{display:flex;flex-wrap:wrap;gap:28px}.nums b{display:block;font:900 clamp(30px,4.6vw,52px)/1 "Noto Sans KR";font-variant-numeric:tabular-nums}
+</style>
+<section class="slide alt" data-t="카나리아가 쓰러졌다">
+  <p class="eyebrow">1-3 불의의 불 · 동대문 청년 창업가 이 대표, 정산을 기다린 지 70일</p>
+  <div class="grid2">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <h2>티메프는 플랫폼 경제의<br><span class="lime" style="color:var(--lime)">카나리아</span>였다</h2>
+      <div class="nums"><div><b>4만 8,124명</b><span class="mute">피해 판매자</span></div><div><b class="red">1조 2,789억</b><span class="mute">미정산금</span></div></div>
+      <p class="lead">새가 쓰러졌는데, 광부들은 아직 갱도 안에서 일하고 있다.</p>
+    </div>
+    <svg class="canary" viewBox="0 0 220 220" aria-label="쓰러지는 카나리아"><path d="M30 200h170"/><path d="M110 150v50"/><g><path d="M80 120c0-30 20-50 46-50 22 0 34 16 34 34 0 26-24 46-54 46-14 0-26-10-26-30z"/><path d="M160 92l20 6-20 8"/><circle cx="142" cy="90" r="3"/><path d="M96 110c10 6 24 6 34-2"/><path d="M80 126l-26 14 30 4"/></g></svg>
+  </div>
+</section>
+
+<!-- 10 3,370만 -->
+<style>
+.ppl{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px;max-width:620px}
+.ppl i{aspect-ratio:1;border-radius:50%;background:#2a312d;transition:background .2s}
+.ppl i.hit{background:var(--red)}
+</style>
+<section class="slide" data-t="3,370만 명의 정보">
+  <p class="eyebrow">어느 날 정보가 사라진다 · 2025년 11월</p>
+  <h2>쿠팡에서 <span class="red">3,370만 명</span>의 정보가 새어 나갔다</h2>
+  <div class="ppl" id="ppl" aria-label="100명 가운데 65명"></div>
+  <p class="lead">대한민국 100명 중 65명. 이름, 주소, 전화번호, 구매 이력, 공동현관 비밀번호까지.</p>
+  <p class="hand">"우리 집 주소가 나갔느냐?"</p>
+</section>
+
+<!-- 11 29명 -->
+<style>
+.dots{display:flex;flex-wrap:wrap;gap:10px;max-width:520px}
+.dots i{width:28px;height:28px;border-radius:50%;border:2px solid #56605b}
+.dots i.ok{border-color:var(--lime);background:var(--lime)}
+.pay{display:flex;gap:18px;align-items:flex-end;font-variant-numeric:tabular-nums}
+.pay div{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:14px;color:var(--mute)}
+.pay span.c{width:46px;background:var(--red);border-radius:4px 4px 0 0}
+</style>
+<section class="slide alt" data-t="29명이 죽었는데">
+  <p class="eyebrow">어느 날 사람이 죽는다 · 쿠팡 물류센터</p>
+  <div class="grid2">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <h2>29명이 목숨을 잃었다.<br>산업재해로 인정된 죽음은 <span style="color:var(--lime)">2명</span>.</h2>
+      <div class="dots" id="dots" aria-label="29명 중 2명"></div>
+      <p class="lead">나머지 27명의 죽음은 개인의 불운으로 처리됐다.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <p class="mute">2020년 한 노동자의 월급</p>
+      <div class="pay"><div><span class="c" style="height:6px"></span>첫 달 1만 원</div><div><span class="c" style="height:120px"></span>다음 달 20만 5천 원</div></div>
+      <p class="lead">시간당 처리량(UPH) 알고리즘이 그를 몰아붙였다. 더 빨리, 더 많이, 쉬지 말고. 그 달에 그는 세상을 떠났다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12 5G와 비둘기 -->
+<style>
+.race{display:grid;gap:18px;max-width:780px}
+.lane{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;align-items:center}
+.track{height:42px;border-bottom:1px dashed #3a443f;position:relative}
+.runner{position:absolute;left:0;bottom:4px;font:700 14px/1 "Noto Sans KR";white-space:nowrap;padding:8px 12px;border-radius:999px;transform:translateX(0);transition:left 1s cubic-bezier(.2,.9,.2,1)}
+.r1{background:var(--mint);color:#06110c}.r2{background:#3a443f;color:var(--ink);transition-duration:9s;transition-timing-function:linear}
+.race.go .r1{left:calc(100% - 9em)}.race.go .r2{left:12%}
+</style>
+<section class="slide" data-t="5G로 벌고 비둘기로 책임진다">
+  <p class="eyebrow">이 모든 사건의 공통점</p>
+  <h2>이익은 <span class="mint">로켓</span>으로,<br>책임은 <span class="mute">비둘기 전령</span>으로</h2>
+  <div class="race" id="race">
+    <div class="lane"><b>이익</b><div class="track"><span class="runner r1">수수료 · 실시간 정산</span></div></div>
+    <div class="lane"><b>책임</b><div class="track"><span class="runner r2">사과 · 보상 · 제도</span></div></div>
+  </div>
+  <div class="row"><button class="btn" id="gogo">출발</button><span class="note">누가 성냥을 켰는지 끝까지 묻지 않는 순간, 사회는 다음 화재를 예약한다.</span></div>
+</section>
+
+<!-- 13 키오스크 체험 -->
+<style>
+.kio{width:min(340px,100%);background:#e9ece9;color:#111;border-radius:22px;padding:18px;border:10px solid #2b302d;display:flex;flex-direction:column;gap:12px;min-height:330px}
+.kio .scr{flex:1;display:flex;flex-direction:column;gap:10px;justify-content:center;text-align:center}
+.kio .scr b{font-size:19px}
+.kio .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kio .opts button{min-height:52px;border:0;border-radius:10px;background:#d23c2f;color:#fff;font:700 15px "Noto Sans KR";cursor:pointer}
+.kio .opts button.g{background:#4a4f4c}
+.kio .tm{font:700 13px "Noto Sans KR";color:#666;text-align:right;font-variant-numeric:tabular-nums}
+.sigh{min-height:3.4em;color:var(--mute);font-size:15px}
+</style>
+<section class="slide alt" data-t="키오스크 앞에서">
+  <p class="eyebrow">1-4 불안의 불 · 서울 종로의 한 패스트푸드점, 74세 박 할머니</p>
+  <div class="grid2">
+    <div class="kio" id="kio" aria-live="polite">
+      <div class="tm" id="ktm">0초</div>
+      <div class="scr" id="kscr"><b>햄버거를 고르셨습니다</b><span>화면을 눌러 주문을 시작하세요</span></div>
+      <div class="opts" id="kopt"><button type="button" data-a="1">시작</button><button type="button" class="g" data-a="0">처음으로</button></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <h2>기계는 할머니의 돈이 아니라<br><span class="red">속도</span>를 거부했다</h2>
+      <p class="sigh" id="sigh">직접 눌러 보세요. 뒤에 줄이 서 있습니다.</p>
+      <p class="lead">65세 이상 1,000만 명, 다섯 명 중 한 명. 기술에서 밀려났다는 감각은 곧 사회에서 밀려났다는 감각이 된다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 14 광주의 외침 -->
+<style>
+.fee{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;font:900 clamp(34px,5vw,60px)/1 "Noto Sans KR";font-variant-numeric:tabular-nums}
+.fee .arrow{color:var(--mute);font-size:.6em}
+.sig{display:grid;grid-template-columns:repeat(40,minmax(0,1fr));gap:2px;max-width:620px}
+.sig i{aspect-ratio:1;background:#232b27;border-radius:1px}.sig i.on{background:var(--lime)}
+@media(max-width:560px){.sig{grid-template-columns:repeat(25,minmax(0,1fr))}}
+</style>
+<section class="slide" data-t="광주에서 터진 외침">
+  <p class="eyebrow">1-5 2024년 7월, 배달의민족 중개 수수료 기습 인상</p>
+  <div class="fee"><s class="mute">6.8%</s><span class="arrow">→</span><span class="red">9.8%</span></div>
+  <p class="lead">사전 협의도, 의견 수렴도 없었다. 어느 날 통보가 날아왔다. 싫으면 나가라.</p>
+  <div class="grid2">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <p class="hand">"못살겠다, 갈아타자."</p>
+      <p class="lead">닷새 뒤 광주시의회. 분식집, 치킨집, 중국집, 피자집 사장님들이 배달앱 독립선언문을 들었다.</p>
+      <div class="row"><button class="btn" id="sign">독립선언에 서명한다</button></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div class="big" style="color:var(--lime)" id="signN">0</div>
+      <div class="sig" id="sig" aria-hidden="true"></div>
+    </div>
+  </div>
+  <p class="note">1,547은 통계가 아니라 새로운 규칙을 향해 서명한 다윗들의 이름이다. 그 뒤 상생협의체가 움직였고, 수수료 체계가 다시 협상 테이블에 올랐다.</p>
+</section>
+
+<!-- 15 119 -->
+<style>
+.call{max-width:520px;display:flex;flex-direction:column;gap:10px}
+.call button{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:16px}
+.call button:hover,.call button:focus-visible{border-color:var(--red);outline:none}
+.resp{min-height:3.2em;font-weight:700;color:var(--red)}
+</style>
+<section class="slide alt" data-t="소방차는 왜 오지 않는가">
+  <p class="eyebrow">1-6 소방차는 왜 오지 않는가</p>
+  <h2>119에 전화를 건다.<br>뭐라고 신고할 것인가.</h2>
+  <div class="call" id="call">
+    <button type="button">배달앱 수수료 때문에 가게가 타고 있습니다</button>
+    <button type="button">플랫폼이 정산금을 안 줘서 사업이 타고 있습니다</button>
+    <button type="button">키오스크를 못 써서 존엄이 타고 있습니다</button>
+  </div>
+  <p class="resp" id="resp" aria-live="polite"></p>
+  <p class="lead">화재 진압 매뉴얼에 이런 불은 없다. 게임은 이미 시작됐는데, 아무도 규칙을 설명해 주지 않았다.</p>
+</section>
+
+<!-- 16 맺음 -->
+<style>
+.end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:18px;overflow:hidden;max-width:860px}
+.end div{padding:24px}.end div+div{background:rgba(46,211,160,.08);border-left:1px solid var(--line)}
+@media(max-width:600px){.end{grid-template-columns:minmax(0,1fr)}.end div+div{border-left:0;border-top:1px solid var(--line)}}
+.end b{display:block;font:900 clamp(22px,3vw,32px)/1.25 "Noto Sans KR";margin-top:6px}
+.nextch{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+</style>
+<section class="slide" data-t="세상의 불은 규칙으로 끈다">
+  <p class="eyebrow">1장을 마치며 · 규칙의 부재</p>
+  <div class="end">
+    <div><span class="mute">눈에 보이는 불은</span><b>물로 끈다</b></div>
+    <div><span class="mute">세상의 불은</span><b class="mint">규칙으로 끈다</b></div>
+  </div>
+  <p class="lead">세 개의 불은 따로 타는 것 같지만 뿌리는 하나다. 기술이 문제가 아니다. 그것을 공정하게 작동시킬 <mark>규칙이 없는 것</mark>이 문제다.</p>
+  <p class="q">새로운 규칙은 어디서 오는가.<br>누가 쓰는가.</p>
+  <div class="nextch"><span class="mute">다음 쪽지 묶음</span><b>2장. 규칙으로 끈다</b><span class="note">준비 중</span><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="../index.html">목록으로</a></div>
+  <p class="note">수치와 사례는 『소상공인을 버린 AI』(더봄, 2026) 원고를 따랐다. 전부는 책에.</p>
+</section>
+
+</main>
+<nav class="nav" aria-label="쪽지 넘기기">
+  <a class="home" href="../index.html">목록</a><span class="num"></span><span class="ttl"></span>
+  <button class="arr prev" type="button" aria-label="이전">←</button>
+  <div class="tape"></div>
+  <button class="arr next" type="button" aria-label="다음">→</button>
+</nav>
+<script src="../assets/deck.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const won = n => n.toLocaleString('ko-KR');
+// 02
+$('#look').addEventListener('click', e => { const on = $('#split').classList.toggle('dark'); e.target.textContent = on ? '다시 위를 본다' : '고가도로 아래를 본다'; });
+// 04
+$$('.fire').forEach(b => b.addEventListener('click', () => b.classList.toggle('on')));
+// 05
+const cuts = $$('.rcpt .cut'), amt = [3400, 1006, 327, 473]; let step = 0;
+$('#tear').addEventListener('click', e => {
+  if (step >= cuts.length) { step = 0; cuts.forEach(c => c.classList.remove('show')); }
+  else { cuts[step].classList.add('show'); step++; }
+  const out = amt.slice(0, step).reduce((a, b) => a + b, 0);
+  $('#left').textContent = won(12900 - out) + '원';
+  const p = (out / 12900 * 100);
+  $('#pct').textContent = p.toFixed(1) + '%'; $('#pbar').style.width = p + '%';
+  e.target.textContent = step >= cuts.length ? '처음부터 다시' : '한 줄 더 뜯는다';
+});
+// 06
+const bars6 = $$('#mbar i'); const s6 = bars6[0].closest('.slide');
+s6.addEventListener('enter', () => bars6.forEach(i => i.style.width = i.dataset.w + '%'));
+// 07
+$$('.sw').forEach(b => b.addEventListener('click', () => {
+  const w = b.querySelector('.w'), a = b.querySelector('.a'), on = b.classList.toggle('on');
+  const old = b.dataset.o || (b.dataset.o = w.textContent);
+  w.textContent = on ? b.dataset.n : old; a.textContent = on ? '지금' : '그때';
+}));
+// 08
+const shops = $('#shops'); shops.innerHTML = '<span class="shop"></span>'.repeat(10);
+const s8 = shops.closest('.slide'); let shut = false;
+const count = (el, to, ms) => { const t0 = performance.now(); const f = t => { const k = Math.min(1, (t - t0) / ms); el.textContent = won(Math.round(to * (1 - (1 - k) ** 3))); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
+s8.addEventListener('enter', () => { if ($('#close').textContent === '0') count($('#close'), 1008282, 1600); });
+$('#year').addEventListener('click', e => {
+  shut = !shut; const s = [...shops.children];
+  [1, 2, 3, 5, 6, 7, 8, 9].forEach((k, i) => setTimeout(() => s[k].classList.toggle('shut', shut), shut ? i * 140 : 0));
+  e.target.textContent = shut ? '다시 열어 본다' : '10곳이 문을 열었다, 1년 뒤';
+});
+// 10
+const ppl = $('#ppl'); ppl.innerHTML = '<i></i>'.repeat(100);
+ppl.closest('.slide').addEventListener('enter', () => [...ppl.children].forEach((d, k) => { d.classList.remove('hit'); if (k < 65) setTimeout(() => d.classList.add('hit'), 300 + k * 18); }));
+// 11
+$('#dots').innerHTML = Array.from({ length: 29 }, (_, k) => `<i class="${k < 2 ? 'ok' : ''}"></i>`).join('');
+// 12
+$('#gogo').addEventListener('click', e => { const r = $('#race'); r.classList.remove('go'); void r.offsetWidth; r.classList.add('go'); e.target.textContent = '다시'; });
+// 13 키오스크
+const Q = [
+  ['세트로 하시겠습니까?', '세트', '단품'], ['사이드 메뉴를 변경하시겠습니까?', '변경', '유지'],
+  ['음료 사이즈를 선택하세요', '라지', '미디엄'], ['적립 포인트가 있으십니까?', '휴대폰 번호', '건너뛰기'],
+  ['매장에서 드시나요?', '매장', '포장'], ['결제 수단을 선택하세요', '카드', '간편결제']
+];
+const S = ['(뒤에서 작게 한숨 쉬는 소리)', '"저기요, 아직이에요?"', '(줄이 여섯 명으로 늘었다)', '식은땀이 흐른다. 손끝이 떨린다.', '취소 버튼이 어디 있는지 보이지 않는다.'];
+let qi = -1, sec = 0, timer = null;
+const kscr = $('#kscr'), kopt = $('#kopt'), sigh = $('#sigh');
+const draw = () => {
+  if (qi >= Q.length) {
+    clearInterval(timer); timer = null;
+    kscr.innerHTML = `<b>주문이 접수되었습니다</b><span>${sec}초 걸렸습니다</span>`;
+    kopt.innerHTML = '<button type="button" class="g" data-a="r">처음부터</button><button type="button" class="g" data-a="r">닫기</button>';
+    sigh.innerHTML = '할머니는 끝내 이 화면을 보지 못했다. <b class="red">"안 먹으련다."</b> 아무도 그녀를 붙잡지 않았다.';
+    return;
+  }
+  const [q, a, b] = Q[qi];
+  kscr.innerHTML = `<b>${q}</b><span>${qi + 1} / ${Q.length}</span>`;
+  kopt.innerHTML = `<button type="button" data-a="1">${a}</button><button type="button" class="g" data-a="1">${b}</button>`;
+};
+kopt.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.a === 'r') { qi = -1; sec = 0; $('#ktm').textContent = '0초'; kscr.innerHTML = '<b>햄버거를 고르셨습니다</b><span>화면을 눌러 주문을 시작하세요</span>'; kopt.innerHTML = '<button type="button" data-a="1">시작</button><button type="button" class="g" data-a="0">처음으로</button>'; sigh.textContent = '직접 눌러 보세요. 뒤에 줄이 서 있습니다.'; return; }
+  if (b.dataset.a === '0') return;
+  if (!timer) timer = setInterval(() => { sec++; $('#ktm').textContent = sec + '초'; if (sec % 3 === 0) sigh.textContent = S[Math.min(S.length - 1, sec / 3 - 1)]; }, 1000);
+  qi++; draw();
+});
+// 14
+const sig = $('#sig'); sig.innerHTML = '<i></i>'.repeat(200);
+$('#sign').addEventListener('click', e => {
+  const cells = [...sig.children]; cells.forEach(c => c.classList.remove('on'));
+  cells.forEach((c, k) => setTimeout(() => c.classList.add('on'), k * 8));
+  count($('#signN'), 1547, 1700); e.target.textContent = '서명한 다윗 1,547명';
+});
+// 15
+const R = ['접수할 수 없는 신고입니다.', '해당 유형의 화재는 출동 대상이 아닙니다.', '화재 진압 매뉴얼에 없는 불입니다.'];
+$$('#call button').forEach((b, i) => b.addEventListener('click', () => { $('#resp').textContent = R[i]; }));
+}
+</script>
+</body>
+</html>
