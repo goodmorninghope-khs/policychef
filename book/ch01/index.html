@@ -328,21 +328,27 @@
 
 <!-- 16 맺음 -->
 <style>
-.end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:18px;overflow:hidden;max-width:860px}
-.end div{padding:24px}.end div+div{background:rgba(46,211,160,.08);border-left:1px solid var(--line)}
-@media(max-width:600px){.end{grid-template-columns:minmax(0,1fr)}.end div+div{border-left:0;border-top:1px solid var(--line)}}
-.end b{display:block;font:900 clamp(22px,3vw,32px)/1.25 "Noto Sans KR";margin-top:6px}
-.nextch{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.close2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;max-width:980px}
+.close2>div{border:1px solid var(--line);border-radius:18px;padding:22px 24px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:center}
+.close2>div+div{border-color:#2f5f4e;background:rgba(46,211,160,.07)}
+.close2 svg{width:72px;height:72px}
+.close2 span{display:block;color:var(--mute);font-size:15px}
+.close2 b{display:block;font:900 clamp(24px,3vw,34px)/1.2 "Noto Sans KR"}
+@media(max-width:600px){.close2{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="slide" data-t="세상의 불은 규칙으로 끈다">
   <p class="eyebrow">1장을 마치며 · 규칙의 부재</p>
-  <div class="end">
-    <div><span class="mute">눈에 보이는 불은</span><b>물로 끈다</b></div>
-    <div><span class="mute">세상의 불은</span><b class="mint">규칙으로 끈다</b></div>
+  <h2>세 개의 불, 뿌리는 하나</h2>
+  <div class="close2">
+    <div><svg class="pic" viewBox="0 0 72 72" aria-hidden="true"><path d="M36 8c10 16 20 26 20 38a20 20 0 0 1-40 0c0-12 10-22 20-38z" style="stroke:#7c8781"/></svg><div><span>눈에 보이는 불은</span><b style="color:#9aa59f">물로 끈다</b></div></div>
+    <div><svg class="pic" viewBox="0 0 72 72" aria-hidden="true"><rect class="m" x="22" y="4" width="28" height="64" rx="10"/><circle class="fr" cx="36" cy="19" r="7"/><circle class="fy" cx="36" cy="36" r="7"/><circle class="f" cx="36" cy="53" r="7"/></svg><div><span>세상의 불은</span><b class="mint">규칙으로 끈다</b></div></div>
   </div>
-  <p class="lead">세 개의 불은 따로 타는 것 같지만 뿌리는 하나다. 기술이 문제가 아니다. 그것을 공정하게 작동시킬 <mark>규칙이 없는 것</mark>이 문제다.</p>
+  <p class="lead">기술이 문제가 아니다. 플랫폼이 문제가 아니다. 그것을 공정하게 작동시킬 <mark>규칙이 없는 것</mark>이 문제다.</p>
   <p class="q">새로운 규칙은 어디서 오는가.<br>누가 쓰는가.</p>
-  <div class="nextch"><span class="mute">다음 쪽지 묶음</span><b>2장. 규칙으로 끈다</b><span class="note">준비 중</span><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="../index.html">목록으로</a></div>
+  <div class="ending">
+    <div class="nx"><span class="mute">다음 쪽지 묶음</span><b>2장. 규칙으로 끈다</b></div>
+    <div class="go"><a class="btn" href="../ch02/index.html">2장 열기 →</a><a class="btn" href="../index.html">목록</a></div>
+  </div>
   <p class="note">수치와 사례는 『소상공인을 버린 AI』(더봄, 2026) 원고를 따랐다. 전부는 책에.</p>
 </section>
 

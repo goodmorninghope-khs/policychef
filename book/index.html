@@ -3,11 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="『소상공인을 버린 AI』의 각 장을 눌러 보고, 뜯어 보고, 직접 서 보며 읽는 쪽지 묶음.">
-<meta property="og:title" content="소상공인을 버린 AI — 만져 보는 쪽지">
-<meta property="og:description" content="치킨 한 마리 영수증을 뜯고, 키오스크 앞에 서 보고, 119에 신고할 수 없는 불을 신고해 보세요.">
-<meta property="og:image" content="https://policychef.vercel.app/img/fb-book-cover.jpg">
-<meta property="og:url" content="https://policychef.vercel.app/book/">
 <title>소상공인을 버린 AI — 만져 보는 쪽지</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+KR:wght@500;700&family=Yeon+Sung&display=swap" rel="stylesheet">
@@ -54,7 +49,7 @@ p{margin:0}a{color:var(--mint)}
     <h1><b>소</b>상공인을<br>버린 AI</h1>
     <p class="sub">600만 다윗들의 디지털 권리를 묻다</p>
     <p class="lead">책의 각 장을 눌러 보고, 뜯어 보고, 직접 서 보며 읽습니다. 치킨 한 마리 영수증을 한 줄씩 뜯고, 키오스크 앞에 서 보고, 119에 신고할 수 없는 불을 신고해 보세요.</p>
-    <div class="cta"><a class="btn fill" href="ch01/index.html">1장부터 열기</a><a class="btn" href="#toc">차례 보기</a></div>
+    <div class="cta"><a class="btn fill" href="prologue/index.html">프롤로그부터 열기</a><a class="btn" href="#toc">차례 보기</a></div>
     <div class="slits" aria-hidden="true" id="slits"></div>
   </div>
   <figure><img src="assets/cover.webp" alt="『소상공인을 버린 AI』 표지 — 김현성 지음, 더봄"></figure>
@@ -94,7 +89,7 @@ p{margin:0}a{color:var(--mint)}
 </style>
 <section class="band" id="toc">
   <h2 style="font-size:clamp(30px,4vw,46px)">열네 개의 틈</h2>
-  <p class="mute" style="margin-top:10px">틈 하나가 장 하나입니다. 열린 틈부터 들여다보세요. 나머지는 차례로 열립니다.</p>
+  <p class="mute" style="margin-top:10px">틈 하나가 장 하나입니다. 프롤로그부터 에필로그까지 쪽지 175장. 아무 틈이나 눌러 들여다보세요.</p>
   <div id="parts"></div>
 </section>
 
@@ -120,27 +115,27 @@ footer{padding:28px max(6vw,18px) 40px;max-width:1240px;margin:0 auto;font-size:
 <script>
 {
 const P = [
-  { k: '프롤로그', s: '', c: [{ n: '프롤로그', t: '“소버린이요? 소상공인을 버린 AI 아닌가요?”', d: '2025년 6월, 광주. 나는 디지털 실학자다.' }] },
-  { k: '1부 뜻(志)', s: '다 그래? 바꾸자!', c: [
-    { n: '1장', t: '불이 났다', d: '불공정, 불의, 불안. 냄새 없는 세 개의 불.', h: 'ch01/index.html' },
-    { n: '2장', t: '규칙으로 끈다', d: '뗏목을 이고 산을 오르는 사람들, 적기조례, 심판이 선수복을 입고 뛴다.' },
-    { n: '3장', t: '개인의 규칙: 종속에서 연결로', d: '네 번의 해방, 1,000명의 팬, 다윗의 물맷돌.' },
-    { n: '4장', t: '사회의 규칙: 신청에서 발견으로', d: '신청 0명, 탑승 1,200명. 무영등을 켜라.' },
-    { n: '5장', t: '국가의 규칙: 공급에서 수요로', d: '아이폰의 진짜 아버지, 낙수가 아니라 분수, 다윗의 디딤돌.' }] },
-  { k: '2부 땀(汗)', s: '해봤더니 됩니다', c: [
-    { n: '6장', t: '서울: 사회의 룰을 바꾸다', d: '30억 건의 통화 데이터와 올빼미버스, 소셜특별시.' },
-    { n: '7장', t: '유통센터: 개인의 룰을 바꾸다', d: '디지털 경제백신 하이파이브, 54,000개의 얼굴들.' },
-    { n: '8장', t: '광주: 국가의 룰을 바꾸다', d: '지산D소, 수요혁신의 실험.' },
-    { n: '9장', t: '징비록: 실패를 기록해야 역사가 된다', d: '개인의 무지, 사회의 단절, 국가의 방임.' }] },
-  { k: '3부 때(時)', s: '지금 아니면 언제', c: [
-    { n: '10장', t: '디지털 권리장전', d: '알 권리부터 공정할 권리까지, 열 가지 권리.' },
-    { n: '11장', t: '소무(小務) 10조', d: '기준국가의 열 가지 해법.' },
-    { n: '12장', t: '기준국가: 물줄기가 돌아갔다', d: '2030년, 순자 씨의 어떤 하루.' }] },
-  { k: '에필로그', s: '', c: [{ n: '에필로그', t: '물음표는 낚싯바늘이다', d: '씨앗 속 사과는 셀 수 없다.' }] }
+  { k: '프롤로그', s: '', c: [{ n: '프롤로그', t: '“소버린이요? 소상공인을 버린 AI 아닌가요?”', d: '광주 송정역 떡갈비집, 폭탄돌리기, 혁신의 역설.', h: 'prologue/index.html', q: 9 }] },
+  { k: '1부 뜻(志)', s: '‘다 그래’를 ‘바꾸자’로', c: [
+    { n: '1장', t: '불이 났다', d: '불공정, 불의, 불안. 냄새 없는 세 개의 불.', h: 'ch01/index.html', q: 16 },
+    { n: '2장', t: '규칙으로 끈다', d: '뗏목을 이고 산을 오르는 사람들, 적기조례, 심판이 선수복을 입고 뛴다.', h: 'ch02/index.html', q: 15 },
+    { n: '3장', t: '개인의 규칙: 종속에서 연결로', d: '네 번의 해방, 1,000명의 팬, 네 개의 물맷돌.', h: 'ch03/index.html', q: 12 },
+    { n: '4장', t: '사회의 규칙: 신청에서 발견으로', d: '신청 0명, 탑승 1,200명. 무영등을 켜라.', h: 'ch04/index.html', q: 13 },
+    { n: '5장', t: '국가의 규칙: 공급에서 수요로', d: '아이폰의 진짜 아버지, 낙수가 아니라 분수, 다윗의 디딤돌.', h: 'ch05/index.html', q: 13 }] },
+  { k: '2부 땀(汗)', s: '했다는 것으로 하겠다는 것을 증거한다', c: [
+    { n: '6장', t: '서울: 새로운 연결, 다른 경험', d: '청책, 네 개의 기둥, 30억 건의 올빼미버스, 꺼진 불.', h: 'ch06/index.html', q: 14 },
+    { n: '7장', t: '유통센터: 하이파이브, 디지털 경제백신', d: '떡볶이집 사장님의 첫 방송, 홍천 할머니, 54,000명의 다윗.', h: 'ch07/index.html', q: 14 },
+    { n: '8장', t: '지산D소: 바보야, 문제는 수요혁신이야', d: '세 개의 D, 1소1상, 배민 독립선언, QR광주, 광주푸드클럽.', h: 'ch08/index.html', q: 16 },
+    { n: '9장', t: '징비록: 통촉을 구합니다', d: '개인의 무지, 사회의 단절, 국가의 방임. 다섯 가지 교훈.', h: 'ch09/index.html', q: 11 }] },
+  { k: '3부 때(時)', s: '‘나라’가 못하면 ‘나’라도 해야 한다', c: [
+    { n: '10장', t: '야수를 가두고, 락인을 풀고, 탈출의 길을 열라', d: '데이터 면허제, 데이터 이동권, 집단소송제. 세 가지 원칙.', h: 'ch10/index.html', q: 11 },
+    { n: '11장', t: '디지털 권리장전: 10가지 권리', d: '알 권리부터 공정할 권리까지. 무지를 깨우고, 단절을 잇고, 방임을 끝내다.', h: 'ch11/index.html', q: 9 },
+    { n: '12장', t: '소무(小務) 10조: 기준국가의 10가지 해법', d: '로코노미 AI 고속도로부터 디지털 주치의까지. 창작이 아니라 발견.', h: 'ch12/index.html', q: 14 }] },
+  { k: '에필로그', s: '', c: [{ n: '에필로그', t: '씨앗 속 사과는 셀 수 없다', d: '다시 그 떡갈비집. 이 씨앗을, 함께 심어 주시겠습니까?', h: 'epilogue/index.html', q: 8 }] }
 ];
 const esc = s => s.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const card = c => c.h
-  ? `<a class="ch open" href="${c.h}"><span class="n">${esc(c.n)} · 쪽지 16장</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="go">열기 →</span></a>`
+  ? `<a class="ch open" href="${c.h}"><span class="n">${esc(c.n)} · 쪽지 ${c.q}장</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="go">열기 →</span></a>`
   : `<div class="ch"><span class="n">${esc(c.n)}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="soon">곧 열립니다</span></div>`;
 document.getElementById('parts').innerHTML = P.map(p => `<div class="part"><h2>${esc(p.k)}${p.s ? `<span>${esc(p.s)}</span>` : ''}</h2><div class="chs">${p.c.map(card).join('')}</div></div>`).join('');
 const h = [28, 44, 20, 52, 36, 48, 24, 56, 32, 40, 18, 46, 30, 50];

@@ -1,0 +1,177 @@
+<!--title: 10장. 야수를 가두고, 락인을 풀고, 탈출의 길을 열라-->
+<!-- 01 표지 -->
+<section class="slide" data-t="표지">
+  <p class="eyebrow fade">PART 3 때(時) · 10장 · '나라'가 못하면 '나'라도 해야 한다</p>
+  <h1 class="fade">야수를 가두고,<br>락인을 풀고,<br><span class="mint">탈출의 길을 열라</span></h1>
+  <p class="lead fade">2025년의 증거로 기준국가의 원칙을 세우다.</p>
+</section>
+
+<!-- 02 왜 -->
+<section class="slide alt" data-t="불은 왜 났는가">
+  <p class="eyebrow">10-1 세 번의 질문, 그리고 반복되는 역사</p>
+  <div class="chain" id="why" style="display:grid;gap:10px;max-width:720px">
+    <div class="st card"><b>불은 왜 났는가?</b> <span class="mute">규칙이 없어서다.</span></div>
+    <div class="st card"><b>규칙은 왜 없는가?</b> <span class="mute">아무도 세우지 않아서다.</span></div>
+    <div class="st card" style="border-color:#2f5f4e"><b class="mint">기술이 세상을 뒤흔들 때마다 인류는 같은 질문을 던졌고, 결국 규칙을 세웠다.</b></div>
+  </div>
+  <div class="row"><button class="btn" data-step="#why">묻는다</button></div>
+</section>
+
+<!-- 03 세 질문 -->
+<section class="slide" data-t="세 번의 질문, 세 번의 대답">
+  <p class="eyebrow">역사는 같은 패턴을 반복하며 진보해 왔다</p>
+  <h2>세 번의 질문, 세 번의 대답</h2>
+  <div class="cards">
+    <button class="tap" type="button"><span class="k">1910 · 플렉스너 보고서</span><span class="d">이 위험한 힘을 누구에게 맡길 것인가. 155개 의대 가운데 80여 곳이 문을 닫고 의료 면허가 세워졌다. → 큰 힘에는 면허를</span></button>
+    <button class="tap" type="button"><span class="k">2004 · 번호이동제</span><span class="d">갇힌 자에게 떠날 자유를 줄 것인가. 번호는 이용자의 것. 떠날 수 있게 되자 요금이 내려갔다. → 갇힌 자에게 떠날 자유를</span></button>
+    <button class="tap" type="button"><span class="k">1956 · 미나마타</span><span class="d">피해자가 홀로 싸우게 할 것인가. 20년의 고독한 소송 끝에 집단으로 싸울 제도가 생겼다. → 피해자에게 연대의 길을</span></button>
+  </div>
+  <p class="lead">문제는 디지털 시대인 지금, 우리가 이 질문들에 <mark>아직 답하지 못했다</mark>는 사실이다.</p>
+</section>
+
+<!-- 04 2025.12.30 -->
+<section class="slide alt" data-t="2025년 12월 30일, 국회">
+  <p class="eyebrow">10-2 같은 날, 같은 시각, 국회</p>
+  <div class="vs">
+    <div><span class="mute">본회의장</span><b class="mint">AI기본법 개정안 통과</b><span class="mute">위반 과태료 최대 3,000만 원</span></div>
+    <div style="background:rgba(229,72,59,.07)"><span class="mute">옆 회의실</span><b class="red">쿠팡 청문회</b><span class="mute">3,370만 명 유출, 29명 사망. 의장은 불출석했다.</span></div>
+  </div>
+  <div class="row" style="align-items:baseline"><span class="big red">0.00007%</span><span class="lead">3,000만 원을 쿠팡 연 매출 41조 원에 견준 비율</span></div>
+  <p class="note">EU AI법은 가장 무거운 위반에 전 세계 매출의 최대 7%를 매긴다.</p>
+</section>
+
+<!-- 05 삼각형 -->
+<style>
+.tri{width:min(100%,460px);height:auto}
+.tri path{fill:rgba(229,72,59,.06);stroke:var(--red);stroke-width:2.5}
+.tri circle{fill:var(--bg);stroke:var(--red);stroke-width:2.5;transition:fill .3s}
+.tri text{fill:var(--ink);font:700 16px "Noto Sans KR";text-anchor:middle}
+.tri g{cursor:pointer}.tri g.on circle{fill:var(--red)}
+.trid{min-height:5em}
+</style>
+<section class="slide" data-t="탈출 불가능의 삼각형">
+  <p class="eyebrow">쿠팡이 사라져도, AI가 진화해도, 이 구조를 깨지 못하면 비극은 반복된다</p>
+  <div class="grid2">
+    <svg class="tri" id="tri" viewBox="0 0 460 380" role="group" aria-label="야수, 락인, 탈출 불가능의 삼각형">
+      <path d="M230 40L400 320H60Z"/>
+      <g data-i="0" tabindex="0"><circle cx="230" cy="40" r="34"/><text x="230" y="46">야수</text></g>
+      <g data-i="1" tabindex="0"><circle cx="60" cy="320" r="34"/><text x="60" y="326">락인</text></g>
+      <g data-i="2" tabindex="0"><circle cx="400" cy="320" r="34"/><text x="400" y="326">탈출 불가</text></g>
+    </svg>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <h2>통제되지 않는 힘이<br>데이터로 사람을 가둔다</h2>
+      <p class="lead trid" id="trid">꼭짓점을 눌러 보세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 06 17.3% -->
+<section class="slide alt" data-t="17.3%가 한계였다">
+  <p class="eyebrow">10-3 15년의 교훈 · 광주 배민 독립선언</p>
+  <div class="bars">
+    <div class="bar"><span>떠난 사장님</span><span class="b"><i data-w="17.3"></i></span><span class="v">17.3%</span></div>
+    <div class="bar"><span>떠나지 못한 사장님</span><span class="b"><i class="r" data-w="82.7"></i></span><span class="v">82.7%</span></div>
+  </div>
+  <h2>리뷰도, 단골도<br>가져갈 수 없었다</h2>
+  <p class="lead">현장에서 땀 흘리는 것만으로는 부족했다. 대못을 박지 못하면 시장이 바뀔 때 사라지고, 역량을 키워도 종속 구조는 그대로다. 제도가, 법이, 원칙이 필요했다.</p>
+</section>
+
+<!-- 07 원칙 1 면허 -->
+<style>
+.lic{display:grid;gap:10px;max-width:560px}
+.lic label{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer}
+.lic input{width:22px;height:22px;accent-color:var(--mint)}
+.licout{font:900 clamp(26px,3.4vw,38px)/1.2 "Noto Sans KR";color:var(--lime);min-height:1.3em}
+</style>
+<section class="slide" data-t="원칙 1 · 큰 힘에는 자격이 따른다">
+  <p class="eyebrow">10-4 원칙 1 · 큰 힘에는 자격이 따른다 · 데이터 면허제</p>
+  <div class="grid2">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <h2>병원보다 많은 민감 정보,<br>은행보다 방대한 거래.<br>그런데 <span class="red">면허가 없다</span>.</h2>
+      <p class="lead">의사가 중대한 과실을 저지르면 면허가 취소되듯, 반복해 정보를 흘리거나 알고리즘으로 해를 끼친 기업에는 면허 취소와 서비스 정지라는 제동 장치가 있어야 한다.</p>
+    </div>
+    <div class="lic" id="lic">
+      <label><input type="checkbox" data-k="1"> 개인정보 100만 명 이상</label>
+      <label><input type="checkbox" data-k="1"> 거래정보 1,000억 원 이상</label>
+      <label><input type="checkbox" data-k="2"> 노동정보 1만 명 이상</label>
+      <span class="mute">필요한 면허</span>
+      <span class="licout" id="licout">면허 대상 아님</span>
+      <p class="note">공인 데이터안전관리자도 의무로 둔다. 기준은 책의 제안이다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 원칙 2 이동권 -->
+<style>
+.move{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center;max-width:760px}
+.move .box{border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.move .box b{display:block;font:900 clamp(30px,4.6vw,52px)/1.1 "Noto Sans KR";font-variant-numeric:tabular-nums}
+.move .ar{font-size:28px;color:var(--mute)}
+</style>
+<section class="slide alt" data-t="원칙 2 · 떠날 자유가 협상력이다">
+  <p class="eyebrow">10-5 원칙 2 · 떠날 자유가 협상력이다 · 데이터 이동권</p>
+  <h2>2004년엔 번호를 들고,<br>이제는 <span class="mint">데이터</span>를 들고 떠난다</h2>
+  <div class="move">
+    <div class="box"><span class="mute">지금 플랫폼</span><b id="m1">3,000</b><span class="mute">리뷰 · 평점 4.8</span></div>
+    <span class="ar">→</span>
+    <div class="box"><span class="mute">새 플랫폼</span><b id="m2" class="red">0</b><span class="mute" id="m2s">맨손으로 다시</span></div>
+  </div>
+  <div class="row"><button class="btn" id="mgo">데이터 이동권을 켠다</button><span class="note">반출권 · 이전권 · 삭제권. EU GDPR 제20조.</span></div>
+</section>
+
+<!-- 09 원칙 3 구제 -->
+<section class="slide" data-t="원칙 3 · 피해에는 구제가 따른다">
+  <p class="eyebrow">10-6 원칙 3 · 피해에는 구제가 따른다 · 2017년 아이폰 배터리 게이트</p>
+  <h2>같은 피해, 다른 결과</h2>
+  <div class="bars">
+    <div class="bar"><span>미국 · 집단소송</span><span class="b"><i data-w="100"></i></span><span class="v">합의금 약 6,000억 원</span></div>
+    <div class="bar"><span>한국 · 개별 소송</span><span class="b"><i class="r" data-w="1"></i></span><span class="v">1인당 7만 원</span></div>
+  </div>
+  <div class="cards">
+    <div class="card"><b class="mint">집단소송제</b><br>한 사람이 이기면 모두가 배상받는다</div>
+    <div class="card"><b class="mint">징벌적 손해배상</b><br>피해의 3배, 반복하면 10~20배</div>
+    <div class="card"><b class="mint">증거개시제</b><br>무엇을, 언제 알았고, 왜 숨겼는지</div>
+  </div>
+</section>
+
+<!-- 10 무영등 세 빛 -->
+<style>
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px}
+@media(max-width:600px){.three{grid-template-columns:minmax(0,1fr)}}
+.three button{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px;transition:all .3s}
+.three button:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.three button b{font:900 22px "Noto Sans KR";color:#4a554f;transition:color .3s}
+.three button.on{border-color:var(--lime);background:rgba(228,238,142,.08);box-shadow:0 0 40px rgba(228,238,142,.12)}.three button.on b{color:var(--lime)}
+</style>
+<section class="slide alt" data-t="무영등, 세 가지 빛">
+  <p class="eyebrow">10-7 하나의 법만으로는 부족하다</p>
+  <h2>세 가지 빛이 모일 때<br><span class="mint">그늘이 사라진다</span></h2>
+  <div class="three" id="three">
+    <button type="button"><span class="mute">사전 예방</span><b>데이터 면허법</b><span class="mute">야수가 풀려나기 전에 가둔다</span></button>
+    <button type="button"><span class="mute">중간 구제</span><b>데이터 이동권법</b><span class="mute">갇힌 이용자에게 탈출구를</span></button>
+    <button type="button"><span class="mute">사후 정의</span><b>집단소송법</b><span class="mute">피해자가 함께 싸운다</span></button>
+  </div>
+  <p class="lead" id="threel">빛을 하나씩 켜 보세요.</p>
+</section>
+
+<!-- 11 맺음 -->
+<section class="slide" data-t="원칙에서 권리로">
+  <p class="eyebrow">10장을 마치며 · 원칙은 변하지 않는다</p>
+  <h2>기술은 변한다. 플랫폼은 바뀐다.<br><span class="mint">원칙은 변하지 않는다.</span></h2>
+  <p class="q">원칙은 언어가 되어야 하고,<br>언어는 권리가, 권리는 법이 되어야 한다.</p>
+  <div class="ending">
+    <div class="nx"><span class="mute">다음 쪽지 묶음</span><b>11장. 디지털 권리장전</b></div>
+    <div class="go"><a class="btn" href="../ch11/index.html">11장 열기 →</a><a class="btn" href="../index.html">목록</a></div>
+  </div>
+</section>
+<!--script-->
+{ const T = ['<b class="red">야수</b> 소설가 장강명은 기술을 야수라 불렀다. 일단 거리로 뛰쳐나오면 다시 우리에 가두기가 매우 어렵다.', '<b class="red">락인</b> 전호겸 교수의 말로 \'설계된 종속\'. 자유롭게 고른 것 같지만 그 뒤에서 데이터와 알고리즘이 작동한다.', '<b class="red">탈출 불가</b> 피해를 입어도 혼자 싸워야 하고, 떠나면 모든 것을 잃는다.'];
+  $$('#tri g').forEach(g => { const f = () => { $$('#tri g').forEach(x => x.classList.toggle('on', x === g)); $('#trid').innerHTML = T[+g.dataset.i]; }; g.addEventListener('click', f); g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }); }); }
+{ const upd = () => { const c = $$('#lic input:checked'), a = c.filter(x => x.dataset.k === '1').length, b = c.filter(x => x.dataset.k === '2').length;
+    $('#licout').textContent = !a && !b ? '면허 대상 아님' : [a ? `1종 ${a}개` : '', b ? `2종 ${b}개` : ''].filter(Boolean).join(' + ') + (a === 2 && b ? ' · 쿠팡이 여기에 해당' : ''); };
+  $$('#lic input').forEach(i => i.addEventListener('change', upd)); }
+$('#mgo').addEventListener('click', e => { const on = e.target.classList.toggle('on');
+  $('#m1').textContent = on ? '3,000' : '3,000'; $('#m2').textContent = on ? '3,000' : '0'; $('#m2').className = on ? 'mint' : 'red'; $('#m2s').textContent = on ? '리뷰와 평점을 들고 왔다' : '맨손으로 다시';
+  e.target.textContent = on ? '이동권이 없다면' : '데이터 이동권을 켠다'; });
+{ const L = ['사전 예방의 빛이 켜졌다.', '중간 구제의 빛이 더해졌다.', '세 빛이 모였다. 그늘 없는 소버린 AI.']; const B = $$('#three button');
+  B.forEach(b => b.addEventListener('click', () => { b.classList.toggle('on'); const n = B.filter(x => x.classList.contains('on')).length; $('#threel').textContent = n ? L[n - 1] : '빛을 하나씩 켜 보세요.'; })); }
