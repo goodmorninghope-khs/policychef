@@ -12,8 +12,8 @@ for line in open(os.path.join(ROOT, "data/talks.tsv"), encoding="utf-8"):
     line = line.rstrip("\n")
     if not line.strip() or line.startswith("#"):
         continue
-    f = (line.split("\t") + [""] * 11)[:11]
-    d, kind, host, aud, title, place, img, cap, quote, yt, deck = [x.strip() for x in f]
+    f = (line.split("\t") + [""] * 12)[:12]
+    d, kind, host, aud, title, place, img, cap, quote, yt, deck, news = [x.strip() for x in f]
     if host == "주최 확인 중":
         host = ""
     p = [int(x) for x in d.split(".")]
@@ -24,7 +24,7 @@ for line in open(os.path.join(ROOT, "data/talks.tsv"), encoding="utf-8"):
         title, host = host, ""
     rows.append(dict(d=d, key=key, y=p[0], md=md, wd=wd,
                      kind=kind, host=host, aud=aud, title=title, place=place,
-                     img=img, cap=cap, quote=quote, yt=yt, deck=deck))
+                     img=img, cap=cap, quote=quote, yt=yt, deck=deck, news=news))
 rows.sort(key=lambda r: r["key"])
 _seen = {}
 for r in rows:
@@ -57,6 +57,8 @@ def item(r):
         meta += (" · " if meta else "") + f'<a class="yt" href="https://www.youtube.com/watch?v={esc(r["yt"])}" target="_blank" rel="noopener">▶ 영상</a>'
     if r["deck"]:
         meta += (" · " if meta else "") + f'<a class="deck" href="{esc(r["deck"])}" target="_blank" rel="noopener">강연 자료 ↗</a>'
+    if r["news"]:
+        meta += (" · " if meta else "") + f'<a class="deck" href="{esc(r["news"])}" target="_blank" rel="noopener">기사 ↗</a>'
     wd = f"<small>{r['wd']}</small>" if r["wd"] else ""
     return (f'<li class="t{" has-img" if r["img"] else ""}" id="{r["aid"]}"><div class="dt">{esc(r["md"])}{wd}</div>'
             f'<div><h3>{badge}{esc(r["title"])}</h3><p class="m">{meta}</p>{q}</div></li>')
