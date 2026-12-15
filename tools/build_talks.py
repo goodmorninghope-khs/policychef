@@ -103,7 +103,7 @@ page = f"""<!doctype html>
 <style>html{{color-scheme:light}}body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
 .lg-head{{padding-block:56px 20px;display:grid;gap:14px}}
@@ -160,11 +160,11 @@ page = f"""<!doctype html>
   <div class="wrap navin">
     <a class="brand" href="index.html"><span class="b-pre">정책셰프 </span>김현성<i>.</i></a>
     <div class="links">{nav_links}</div>
-    <a class="nav-cta" href="index.html#contact">강연 문의 →</a>
+    <a class="nav-cta" href="index.html#contact">강연 문의</a>
     <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mmenu"><span></span></button>
   </div>
   <div class="mmenu" id="mmenu" hidden>
-    {nav_links}<a class="cta" href="index.html#contact">강연 문의 →</a>
+    {nav_links}<a class="cta" href="index.html#contact">강연 문의</a>
   </div>
 </nav>
 
