@@ -79,9 +79,9 @@
       <button class="slide-pause" type="button" aria-pressed="false" aria-label="사진 넘김 멈추기" hidden><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect class="ps" x="3" y="2" width="3" height="10" rx="1"/><rect class="ps" x="8" y="2" width="3" height="10" rx="1"/><path class="pl" d="M4 2.5v9l8-4.5z"/></svg></button>
       <a class="ny-open" href="2027/" hidden>소리와 함께 크게 보기</a>
       <div class="ticks" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <script>/* 신년 카드: 1월 1일부터 설날(2월 7일)까지만 사진 칸의 첫 장으로. 지나면 저절로 사라진다. 미리 볼 때는 주소 끝에 ?day=2027-01-01 */
+      <script>/* 신년 카드: 12월 31일부터 설날(2월 7일)까지만 사진 칸의 첫 장으로. 지나면 저절로 사라진다. 미리 볼 때는 주소 끝에 ?day=2027-01-01 */
       (function(){var q=new URLSearchParams(location.search).get('day'),n=q?Date.parse(q+'T12:00:00+09:00'):Date.now(),b=document.querySelector('.hero2-media'),v=b.querySelector('.ny'),a=b.querySelector('.ny-open');
-      if(!(n>=Date.parse('2027-01-01T00:00:00+09:00')&&n<Date.parse('2027-02-08T00:00:00+09:00'))){v.remove();a.remove();return}
+      if(!(n>=Date.parse('2026-12-31T00:00:00+09:00')&&n<Date.parse('2027-02-08T00:00:00+09:00'))){v.remove();a.remove();return}
       b.querySelector('.slides img.on').classList.remove('on');v.hidden=a.hidden=false;v.classList.add('on');b.classList.add('is-ny');
       b.querySelector('.ticks').appendChild(document.createElement('i'));
       if(!matchMedia('(prefers-reduced-motion: reduce)').matches){v.src=v.dataset.video;v.muted=true;v.play().catch(function(){})}})()</script>
