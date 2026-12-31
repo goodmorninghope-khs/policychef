@@ -94,10 +94,10 @@ page = f"""<!doctype html>
 <meta name="description" content="정책셰프 김현성 특강 일지. {first}년부터 공무원·소상공인·학부모·학생 앞에서 나눈 {len(done)}번의 강연·토론 기록.">
 <meta property="og:title" content="특강 일지 · 정책셰프 김현성">
 <meta property="og:description" content="{first}–{last}, 테이블 건너편에서 시작한 {len(done)}번의 이야기.">
-<meta property="og:image" content="https://policychef.vercel.app/img/event/bangjeonghwan-lecture-2026.jpg">
-<meta property="og:url" content="https://policychef.vercel.app/talks.html">
+<meta property="og:image" content="https://policychef.com/img/event/bangjeonghwan-lecture-2026.jpg">
+<meta property="og:url" content="https://policychef.com/talks.html">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://policychef.vercel.app/talks.html">
+<link rel="canonical" href="https://policychef.com/talks.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>특강 일지 · 정책셰프 김현성</title>
 <style>html{{color-scheme:light}}body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}</style>

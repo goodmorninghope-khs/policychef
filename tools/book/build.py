@@ -9,7 +9,7 @@ HEAD = '''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} — 소상공인을 버린 AI</title>
 <meta property="og:title" content="{title} — 소상공인을 버린 AI">
-<meta property="og:image" content="https://policychef.vercel.app/img/fb-book-cover.jpg">
+<meta property="og:image" content="https://policychef.com/img/fb-book-cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+KR:wght@500;700&family=Yeon+Sung&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/deck.css">

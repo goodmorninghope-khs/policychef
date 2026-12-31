@@ -22,7 +22,7 @@
   const y=box.querySelector('.hero2-cap .y'), t=box.querySelector('.hero2-cap .t');
   if(imgs.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const load=n=>{const im=imgs[n%imgs.length];if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}};
-  const film=e=>e.tagName==='VIDEO', dur=e=>film(e)?14400:5000;
+  const film=e=>e.tagName==='VIDEO', dur=e=>film(e)?16800:5000;
   load(1);
   let i=0, timer;
   const show=n=>{

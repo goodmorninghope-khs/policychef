@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: 정책셰프 (policychef)
-description: 김현성(태하)의 프로필·평전 사이트 policychef.vercel.app의 디자인 기준. style.css의 실제 값에서 뽑았다(2026-12-08).
+description: 김현성(태하)의 프로필·평전 사이트 policychef.com의 디자인 기준. style.css의 실제 값에서 뽑았다(2026-12-08).
 colors:
   paper: "#F5F8F7"
   paper-2: "#E9F0EE"

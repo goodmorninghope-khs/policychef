@@ -1,4 +1,4 @@
-# 만져 보는 쪽지 · 『소상공인을 버린 AI』 (policychef.vercel.app/book/)
+# 만져 보는 쪽지 · 『소상공인을 버린 AI』 (policychef.com/book/)
 
 - 구조: 프롤로그 + 1~12장 + 에필로그, 쪽지 175장. 장마다 `book/<장>/index.html`.
 - 원본: `tools/book/src/<장>.html` (머리·아래 막대는 build.py가 감싼다). 고친 뒤 `python3 tools/book/build.py` → `book/`에 생성.

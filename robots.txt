@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://policychef.vercel.app/sitemap.xml
+Sitemap: https://policychef.com/sitemap.xml
