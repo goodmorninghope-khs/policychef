@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김현성의 2027년 새해 인사</title>
+<meta name="description" content="새해 복 많이 지으세요. 뜻과 땀으로 때를 짓겠습니다.">
+<meta property="og:title" content="김현성의 2027년 새해 인사">
+<meta property="og:description" content="새해 복 많이 지으세요. 뜻과 땀으로 때를 짓겠습니다.">
+<meta property="og:image" content="https://policychef.vercel.app/2027/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://policychef.vercel.app/2027/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F5F8F7">
+<link rel="canonical" href="https://policychef.vercel.app/2027/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600&display=swap">
+<style>
+html{color-scheme:light}
+body{margin:0;background:#F5F8F7;color:#10302E;font-family:"Noto Sans KR",sans-serif;word-break:keep-all}
+main{box-sizing:border-box;min-height:100vh;min-height:100dvh;padding:20px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.card{display:block;width:100%;max-width:560px;max-width:min(560px,calc((100vh - 116px)*.8));max-width:min(560px,calc((100dvh - 116px)*.8));aspect-ratio:4/5;border-radius:22px;background:#C9DFEE;object-fit:cover}
+.bar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px}
+.bar button,.bar a{box-sizing:border-box;min-height:44px;display:inline-flex;align-items:center;font:600 15px/1 "Noto Sans KR",sans-serif;border-radius:999px;padding:0 22px;color:#10302E;text-decoration:none}
+.bar button{border:0;background:#10302E;color:#F5F8F7;cursor:pointer}
+.bar a{border:1px solid #CFDCD9}
+.bar :focus-visible{outline:2px solid #136B66;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (hover:hover){.bar button:hover{background:#D95B43}.bar a:hover{border-color:#10302E}}
+</style>
+</head>
+<body>
+<main>
+  <h1 class="sr">김현성의 2027년 새해 인사. 밥 짓고, 글 짓고, 미소 짓고, 복 짓고. 새해 복 많이 지으세요. 뜻과 땀으로 때를 짓겠습니다.</h1>
+  <video class="card" src="/2027/card.mp4" poster="/2027/poster.jpg" width="1080" height="1350" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="bar"><button type="button" id="snd" hidden>소리 켜기</button><a href="/">정책셰프 김현성</a></div>
+</main>
+<script>
+(()=>{
+  const v=document.querySelector('.card'),b=document.getElementById('snd'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const label=()=>b.textContent=v.paused?'카드 재생':v.muted?'소리 켜기':'소리 끄기';
+  b.hidden=false;
+  if(!still)v.play().catch(()=>{});
+  b.addEventListener('click',()=>{if(v.paused){v.muted=false;v.play()}else v.muted=!v.muted;label()});
+  ['play','pause','volumechange'].forEach(e=>v.addEventListener(e,label));label();
+})();
+</script>
+</body>
+</html>
