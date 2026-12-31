@@ -916,9 +916,9 @@ li.t:target{background:color-mix(in srgb,var(--teal) 10%,transparent);border-rad
 .slides .ny.on{opacity:1}
 .is-ny .ticks i{background:rgba(20,33,61,.18)}
 .is-ny .ticks i:first-child.on::after{background:#14213D;animation-duration:14.4s}
-.hero2-media.is-ny::after{height:20%}
+.hero2-media.is-ny::after{display:none}
 .is-ny .hero2-cap{visibility:hidden}
-.ny-open{position:absolute;left:14px;bottom:14px;z-index:3;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:1px solid rgba(238,232,218,.35);background:rgba(11,20,19,.72);color:var(--cream);font-size:14px;font-weight:600;text-decoration:none}
+.ny-open{position:absolute;right:70px;bottom:16px;z-index:3;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:1px solid rgba(238,232,218,.35);background:rgba(11,20,19,.72);color:var(--cream);font-size:14px;font-weight:600;text-decoration:none}
 .hero2-media:not(.is-ny) .ny-open{display:none}
 .ny-open:hover{background:var(--coral);color:#fff}
 .ny-open:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
