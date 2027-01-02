@@ -24,11 +24,11 @@
 .arch-head h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,6vw,48px);margin:0;line-height:1.2}
 .arch-head p{margin:0;color:var(--ink-soft);max-width:60ch}
 .filters{display:grid;gap:10px;padding-block:18px;border-block:1px solid var(--rule)}
-.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.frow .fl{font-family:var(--mono);font-size:11px;color:var(--ink-soft);width:52px}
+.frow{display:flex;flex-wrap:wrap;gap:12px 8px;align-items:center}
+.frow .fl{font-family:var(--mono);font-size:12px;color:var(--ink-soft);width:52px}
 .chip{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);padding:5px 12px;border-radius:999px;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.chip .n{font-family:var(--mono);font-size:11px;opacity:.7;margin-left:4px}
+.chip .n{font-family:var(--mono);font-size:12px;opacity:.7;margin-left:4px}
 .count{font-size:13px;color:var(--ink-soft);padding-top:14px}
 .list{list-style:none;margin:0;padding:0}
 .item{display:grid;grid-template-columns:92px 1fr;gap:4px 20px;padding-block:16px;border-bottom:1px solid var(--rule)}
@@ -37,11 +37,12 @@
 .item h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
 .item h3 a:hover{text-decoration-color:var(--coral)}
 .item h3 a::after{content:" ↗";font-size:12px;color:var(--ink-soft)}
-.meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;font-size:12px;color:var(--ink-soft)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;font-size:13px;color:var(--ink-soft)}
 .tag{font-weight:600}
-.tag.sotong{color:var(--teal)} .tag.minsaeng{color:var(--coral)} .tag.digital{color:var(--amber)} .tag.global{color:var(--sky)} .tag.leader{color:var(--ink)}
+.tag.sotong{color:var(--teal)} .tag.minsaeng{color:var(--coral-t)} .tag.digital{color:var(--amber-t)} .tag.global{color:var(--sky)} .tag.leader{color:var(--ink)}
+.empty{padding:32px 0;border-bottom:1px solid var(--rule)}.empty p{margin:0 0 14px;font-size:16px}
 .todo{margin-top:28px;padding:16px 18px;background:var(--paper-2);font-size:14px;color:var(--ink-soft)}
-@media (max-width:640px){.item{grid-template-columns:1fr}.frow .fl{width:100%}}
+@media (max-width:640px){.item{grid-template-columns:minmax(0,1fr)}.frow .fl{width:100%}}
 </style>
 </head>
 <body>
@@ -70,6 +71,7 @@
 </div>
 <div class="count" id="count" aria-live="polite"></div>
 <ol class="list" id="list"></ol>
+<div class="empty" id="empty" hidden><p id="empty-msg"></p><button class="chip" type="button" id="show-all">전체 보기</button></div>
 <p class="todo">↗ 표시가 있는 제목은 원문으로 이어집니다. 나머지 기록의 원문 링크는 차례로 채워 넣는 중입니다.</p>
 
 <footer>
@@ -168,8 +170,11 @@ function render(){
   renderFilters();
   const rows=ITEMS.filter(i=>(!fp||i[4]===fp)&&(!ft||i[1]===ft));
   document.getElementById('count').textContent=rows.length+'건';
+  document.getElementById('empty').hidden=rows.length>0;
+  if(!rows.length)document.getElementById('empty-msg').textContent='‘'+PILLARS[fp]+'’에는 아직 ‘'+ft+'’ 기록이 없습니다. 다른 형식을 골라 보세요.';
   document.getElementById('list').innerHTML=rows.map(i=>`<li class="item"><div class="dt">${i[0]}</div><div><h3>${i[5]?`<a href="${i[5]}" target="_blank" rel="noopener">${i[3]}</a>`:i[3]}</h3><div class="meta"><span class="tag ${i[4]}">${PILLARS[i[4]]}</span><span>${i[1]}</span>${i[2]?`<span>${i[2]}</span>`:''}</div></div></li>`).join('');
 }
+document.getElementById('show-all').onclick=()=>{fp=null;ft=null;setHash();render();document.querySelector('#f-pillar .chip').focus()};
 const h=location.hash.slice(1); if(PILLARS[h]) fp=h;
 render();
 </script>

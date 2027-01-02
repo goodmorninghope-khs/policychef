@@ -11,6 +11,8 @@ colors:
   teal: "#136B66"
   coral: "#D95B43"
   amber: "#D9962B"
+  coral-text: "#B23F2A"
+  amber-text: "#85580B"
   sky: "#2E6FA3"
   night: "#0B1413"
   night-2: "#13201E"
@@ -117,6 +119,7 @@ components:
 - **ink · ink-soft:** 본문 글자와 보조 글자. 순검정이 아니라 짙은 청록.
 - **teal:** 링크, 연도, 숫자, 카드 윗줄. 사이트의 기본 색.
 - **coral:** 하나뿐인 포인트. 호버, 포커스 테두리, 강조 표시에만 쓴다. 넓은 면을 칠하지 않는다.
+- **coral-text · amber-text:** 밝은 바탕 위 작은 글자(24px 미만)에는 coral·amber 대신 이 색을 쓴다(CSS 변수 --coral-t, --amber-t). 대비 4.5 이상을 지키려는 것이다.
 - **amber · sky:** 보조 분류 색(레시피 표시, 지도·도식). 한 화면에 많이 섞지 않는다.
 - **night · cream:** 상단 메뉴와 어두운 첫 화면. 메뉴 띠는 어디서나 같은 어두운 띠다.
 - **-dark 토큰:** 다크 모드(`prefers-color-scheme: dark`, `data-theme="dark"`)에서 같은 이름의 값을 바꿔 쓴다.
